@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="medallionBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E2B24"/>
+      <stop offset="100%" stop-color="#191815"/>
+    </linearGradient>
+    <linearGradient id="parchmentGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFEBD9"/>
+      <stop offset="55%" stop-color="#DAD4BB"/>
+      <stop offset="100%" stop-color="#B8A97E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer YoRHa octagonal-diamond medallion (~11% transparent margin) -->
+  <polygon
+    points="64,14 100,28 114,64 100,100 64,114 28,100 14,64 28,28"
+    fill="url(#medallionBg)"
+    stroke="url(#parchmentGold)"
+    stroke-width="2.5"
+  />
+  <!-- Inner precision double hairline -->
+  <polygon
+    points="64,21 94,34 107,64 94,94 64,107 34,94 21,64 34,34"
+    fill="none"
+    stroke="#DAD4BB"
+    stroke-opacity="0.38"
+    stroke-width="1"
+  />
+
+  <!-- Orbital reference ring -->
+  <circle cx="64" cy="64" r="30" fill="none" stroke="#DAD4BB" stroke-opacity="0.32" stroke-width="1"/>
+  <circle cx="64" cy="64" r="24" fill="none" stroke="#DAD4BB" stroke-opacity="0.18" stroke-width="0.8" stroke-dasharray="3 4"/>
+
+  <!-- Cardinal geometric tick marks -->
+  <line x1="64" y1="24" x2="64" y2="32" stroke="#DAD4BB" stroke-width="1.5"/>
+  <line x1="64" y1="96" x2="64" y2="104" stroke="#DAD4BB" stroke-width="1.5"/>
+  <line x1="24" y1="64" x2="32" y2="64" stroke="#DAD4BB" stroke-width="1.5"/>
+  <line x1="96" y1="64" x2="104" y2="64" stroke="#DAD4BB" stroke-width="1.5"/>
+
+  <!-- Stylized YoRHa wing geometry -->
+  <path
+    d="M64 34 L73 54 L94 64 L73 74 L64 94 L55 74 L34 64 L55 54 Z"
+    fill="none"
+    stroke="url(#parchmentGold)"
+    stroke-width="2"
+    stroke-linejoin="miter"
+  />
+  <!-- Secondary inner blades -->
+  <polygon points="64,43 70,64 64,85 58,64" fill="#DAD4BB" fill-opacity="0.22"/>
+  <polygon points="43,64 64,58 85,64 64,70" fill="#DAD4BB" fill-opacity="0.18"/>
+
+  <!-- Central YoRHa diamond core -->
+  <polygon points="64,53 75,64 64,75 53,64" fill="#1D1B18" stroke="#EFEBD9" stroke-width="1.8"/>
+  <polygon points="64,58.5 69.5,64 64,69.5 58.5,64" fill="#D96B52"/>
+
+  <!-- Signature YoRHa tactical square pips -->
+  <rect x="62" y="16.5" width="4" height="4" fill="#EFEBD9"/>
+  <rect x="62" y="107.5" width="4" height="4" fill="#EFEBD9"/>
+  <rect x="16.5" y="62" width="4" height="4" fill="#EFEBD9"/>
+  <rect x="107.5" y="62" width="4" height="4" fill="#EFEBD9"/>
+</svg>

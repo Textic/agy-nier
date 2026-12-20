@@ -1,0 +1,64 @@
+{
+  "id": "yorha-bunker-dark",
+  "label": "NieR:Automata — Bunker",
+  "mode": "dark",
+  "seeds": {
+    "background": "#161513",
+    "foreground": "#DED8C3",
+    "primary": "#CFC7AE",
+    "primaryForeground": "#1A1916",
+    "codeForeground": "#E3A37B",
+
+    "sidebar": "#1C1A17",
+    "card": "#23211D",
+    "homeGlow": "#CFC7AE28",
+    "border": "#DED8C322",
+    "cardBorder": "#DED8C332",
+    "link": "#9CC2C7",
+    "success": "#96BD8E",
+    "warning": "#DCB76C",
+    "error": "#E37860",
+
+    "sidebarStrong": "#11100E",
+    "cardStrong": "#2C2924",
+    "borderStrong": "#DED8C34C",
+    "cardBorderStrong": "#DED8C360"
+  },
+  "syntax": {
+    "comment": "#928B7A",
+    "punctuation": "#ACA592",
+    "property": "#D9B886",
+    "deleted": "#E37860",
+    "inserted": "#96BD8E",
+    "tag": "#E08069",
+    "constant": "#DCB76C",
+    "number": "#DFBA7C",
+    "string": "#A8C79D",
+    "attrName": "#D7BF8D",
+    "builtin": "#9CC2C7",
+    "operator": "#C2BAA6",
+    "variable": "#DED8C3",
+    "attrValue": "#A8C79D",
+    "keyword": "#E2836B",
+    "function": "#A2C8CE",
+    "className": "#E2C68E",
+    "regex": "#CFA1B6"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-bunker-dark.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-bunker-dark.jpg",
+      "rendering": "auto",
+      "opacity": 0.45
+    },
+    "chatColumn": {
+      "src": "assets/yorha-hud-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    }
+  }
+}

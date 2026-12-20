@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" preserveAspectRatio="none">
+  <defs>
+    <style>
+      .rail { stroke: #DED8C3; fill: none; vector-effect: non-scaling-stroke; }
+      .rail-strong { stroke: #DED8C3; fill: none; vector-effect: non-scaling-stroke; }
+      .pip { fill: #DED8C3; }
+      .accent { fill: #E07E66; }
+      .gold { fill: #D9B46A; }
+      .scan-left {
+        animation: yorhaScanDown 18s ease-in-out infinite;
+      }
+      .scan-right {
+        animation: yorhaScanUp 22s ease-in-out infinite;
+      }
+      .pulse-pip {
+        animation: yorhaBreath 6s ease-in-out infinite;
+      }
+      @keyframes yorhaScanDown {
+        0% { transform: translateY(-40px); opacity: 0; }
+        12% { opacity: 0.72; }
+        88% { opacity: 0.72; }
+        100% { transform: translateY(860px); opacity: 0; }
+      }
+      @keyframes yorhaScanUp {
+        0% { transform: translateY(860px); opacity: 0; }
+        12% { opacity: 0.58; }
+        88% { opacity: 0.58; }
+        100% { transform: translateY(-40px); opacity: 0; }
+      }
+      @keyframes yorhaBreath {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 0.85; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .scan-left, .scan-right, .pulse-pip { animation: none; opacity: 0.4; }
+      }
+    </style>
+
+    <linearGradient id="edgeFadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DED8C3" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#DED8C3" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edgeFadeRight" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#DED8C3" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#DED8C3" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DED8C3" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E07E66" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#DED8C3" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanGlowGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DED8C3" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D9B46A" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#DED8C3" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="topRuleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DED8C3" stop-opacity="0.28"/>
+      <stop offset="18%" stop-color="#DED8C3" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#DED8C3" stop-opacity="0.05"/>
+      <stop offset="82%" stop-color="#DED8C3" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#DED8C3" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ultra-soft outer margin depth wash (strictly in 3rem gutter outside reading text) -->
+  <rect x="0" y="0" width="24" height="900" fill="url(#edgeFadeLeft)"/>
+  <rect x="876" y="0" width="24" height="900" fill="url(#edgeFadeRight)"/>
+
+  <!-- Primary Left YoRHa vertical telemetry rail -->
+  <line x1="12" y1="26" x2="12" y2="874" class="rail" stroke-opacity="0.20" stroke-width="1"/>
+  <line x1="18" y1="42" x2="18" y2="858" class="rail" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="12" y1="120" x2="12" y2="780" class="rail" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="2 14"/>
+
+  <!-- Primary Right YoRHa vertical telemetry rail -->
+  <line x1="888" y1="26" x2="888" y2="874" class="rail" stroke-opacity="0.20" stroke-width="1"/>
+  <line x1="882" y1="42" x2="882" y2="858" class="rail" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="888" y1="120" x2="888" y2="780" class="rail" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="2 14"/>
+
+  <!-- Graduated tactical coordinate ticks along Left rail -->
+  <g class="rail" stroke-opacity="0.26" stroke-width="1">
+    <line x1="6" y1="120" x2="18" y2="120"/>
+    <line x1="9" y1="210" x2="15" y2="210"/>
+    <line x1="6" y1="300" x2="18" y2="300"/>
+    <line x1="9" y1="390" x2="15" y2="390"/>
+    <line x1="5" y1="450" x2="21" y2="450"/>
+    <line x1="9" y1="510" x2="15" y2="510"/>
+    <line x1="6" y1="600" x2="18" y2="600"/>
+    <line x1="9" y1="690" x2="15" y2="690"/>
+    <line x1="6" y1="780" x2="18" y2="780"/>
+  </g>
+
+  <!-- Graduated tactical coordinate ticks along Right rail -->
+  <g class="rail" stroke-opacity="0.26" stroke-width="1">
+    <line x1="882" y1="120" x2="894" y2="120"/>
+    <line x1="885" y1="210" x2="891" y2="210"/>
+    <line x1="882" y1="300" x2="894" y2="300"/>
+    <line x1="885" y1="390" x2="891" y2="390"/>
+    <line x1="879" y1="450" x2="895" y2="450"/>
+    <line x1="885" y1="510" x2="891" y2="510"/>
+    <line x1="882" y1="600" x2="894" y2="600"/>
+    <line x1="885" y1="690" x2="891" y2="690"/>
+    <line x1="882" y1="780" x2="894" y2="780"/>
+  </g>
+
+  <!-- Center-rail YoRHa indicator pips (mid-height markers) -->
+  <rect x="10" y="448" width="4" height="4" class="accent pulse-pip"/>
+  <rect x="886" y="448" width="4" height="4" class="gold pulse-pip"/>
+
+  <!-- Subtle top & bottom framing hairlines (fading gently toward center) -->
+  <line x1="26" y1="12" x2="874" y2="12" stroke="url(#topRuleGrad)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  <line x1="26" y1="888" x2="874" y2="888" stroke="url(#topRuleGrad)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+
+  <!-- Iconic YoRHa top-edge micro square-band motif (tucked cleanly at outer corners) -->
+  <g class="pip" fill-opacity="0.28">
+    <rect x="34" y="9" width="4" height="2"/>
+    <rect x="44" y="9" width="4" height="2"/>
+    <rect x="54" y="9" width="4" height="2"/>
+    <rect x="64" y="9" width="12" height="2"/>
+    <rect x="824" y="9" width="12" height="2"/>
+    <rect x="842" y="9" width="4" height="2"/>
+    <rect x="852" y="9" width="4" height="2"/>
+    <rect x="862" y="9" width="4" height="2"/>
+  </g>
+
+  <!-- Iconic YoRHa bottom-edge micro square-band motif -->
+  <g class="pip" fill-opacity="0.24">
+    <rect x="34" y="889" width="12" height="2"/>
+    <rect x="52" y="889" width="4" height="2"/>
+    <rect x="62" y="889" width="4" height="2"/>
+    <rect x="834" y="889" width="4" height="2"/>
+    <rect x="844" y="889" width="4" height="2"/>
+    <rect x="854" y="889" width="12" height="2"/>
+  </g>
+
+  <!-- Four Corner YoRHa Architectural Brackets (non-scaling-stroke crispness) -->
+  <!-- Top-Left -->
+  <g>
+    <polyline points="12,38 12,12 38,12" class="rail-strong" stroke-opacity="0.46" stroke-width="1.5"/>
+    <polyline points="18,32 18,18 32,18" class="rail" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="10" y="10" width="4" height="4" class="accent" fill-opacity="0.82"/>
+  </g>
+  <!-- Top-Right -->
+  <g>
+    <polyline points="862,12 888,12 888,38" class="rail-strong" stroke-opacity="0.46" stroke-width="1.5"/>
+    <polyline points="868,18 882,18 882,32" class="rail" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="886" y="10" width="4" height="4" class="pip" fill-opacity="0.72"/>
+  </g>
+  <!-- Bottom-Left -->
+  <g>
+    <polyline points="12,862 12,888 38,888" class="rail-strong" stroke-opacity="0.46" stroke-width="1.5"/>
+    <polyline points="18,868 18,882 32,882" class="rail" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="10" y="886" width="4" height="4" class="pip" fill-opacity="0.72"/>
+  </g>
+  <!-- Bottom-Right -->
+  <g>
+    <polyline points="862,888 888,888 888,862" class="rail-strong" stroke-opacity="0.46" stroke-width="1.5"/>
+    <polyline points="868,882 882,882 882,868" class="rail" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="886" y="886" width="4" height="4" class="accent" fill-opacity="0.82"/>
+  </g>
+
+  <!-- Subtle animated telemetry scanner pulses along outer vertical rails -->
+  <rect x="11" y="0" width="2" height="42" fill="url(#scanGlow)" class="scan-left"/>
+  <rect x="887" y="0" width="2" height="42" fill="url(#scanGlowGold)" class="scan-right"/>
+</svg>
