@@ -51,9 +51,9 @@
       "opacity": 1
     },
     "chat": {
-      "src": "assets/chat-bunker-dark.jpg",
+      "src": "assets/chat-a2-stencil-dark.jpg",
       "rendering": "auto",
-      "opacity": 0.45
+      "opacity": 0.82
     },
     "chatColumn": {
       "src": "assets/yorha-hud-dark.svg",
