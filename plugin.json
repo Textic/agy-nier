@@ -1,14 +1,14 @@
 {
   "name": "nier-automata-yorha",
   "displayName": "NieR:Automata — YoRHa",
-  "description": "Dark monochrome NieR:Automata YoRHa UI themes featuring The White Tower, A2 stencil noir art, The Bunker, high-contrast syntax palettes, and an animated YoRHa HUD chat-column overlay.",
-  "version": "1.3.0",
+  "description": "Dark monochrome NieR:Automata YoRHa UI themes featuring the YoRHa Trio key art, responsive A2 stencil chat wallpaper, The White Tower, The Bunker, high-contrast syntax palettes, and an animated YoRHa HUD overlay.",
+  "version": "1.4.0",
   "author": "Textic",
   "homepage": "https://github.com/Textic/agy-nier",
   "repository": "https://github.com/Textic/agy-nier",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Adjust the chat wallpaper opacity or YoRHa HUD visibility in my NieR:Automata theme",
+    "Adjust the chat wallpaper opacity or A2 position in my NieR:Automata theme",
     "Add another dark monochrome NieR:Automata preset to the plugin",
     "Make the syntax highlighting even more monochrome or tweak the accent colors"
   ]

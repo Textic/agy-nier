@@ -46,14 +46,14 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-tower-dark.jpg",
+      "src": "assets/home-trio-dark.jpg",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/chat-a2-stencil-dark.jpg",
+      "src": "assets/chat-a2-stencil-dark.svg",
       "rendering": "auto",
-      "opacity": 0.82
+      "opacity": 0.85
     },
     "chatColumn": {
       "src": "assets/yorha-hud-dark.svg",
