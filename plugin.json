@@ -1,7 +1,7 @@
 {
   "name": "nier-automata-yorha",
   "displayName": "NieR:Automata — YoRHa",
-  "description": "Dark monochrome NieR:Automata YoRHa UI themes (YoRHa Trio, responsive auto-hiding A2 stencil chat, floating 5-petal Lunar Tears, White Tower, Bunker) plus an interactive pixel-art Unit A2 & Pod 042 MCP App companion with Noir/Chibi models and Pomodoro focus protocol.",
+  "description": "Dark monochrome NieR:Automata YoRHa UI themes (YoRHa Trio, responsive auto-hiding A2 stencil chat, floating 5-petal Lunar Tears, White Tower, Bunker) plus an interactive pixel-art Unit A2 & Pod 042 MCP App companion with YoRHa/Chibi models and Pomodoro focus protocol.",
   "version": "2.0.0",
   "author": "Textic",
   "homepage": "https://github.com/Textic/agy-nier",

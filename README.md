@@ -29,8 +29,8 @@ Built on warm Bunker obsidian (`#161513`), brushed charcoal cards (`#23211D`), c
 
 Open **Unit A2** directly from the **side pane `+` menu** or the **left sidebar** (requires Node.js 20+; zero `npm install` needed — both server and UI are pre-bundled).
 
-* **Two switchable pixel-art models:** **`NOIR`** (stylized monochrome A2) and **`CHIBI`** (compact super-deformed A2), both with smooth head-anchored **4-frame walk cycles**, idle, seated rest, sword slash, and crimson **Berserk (`B-MODE`)** aura.
-* **Pod 042 companion & Route C dialogue:** Pod 042 hovers nearby with dry YoRHa terminal quips (`"Proposal: Take a break."` / `"Shut up, Pod."`).
+* **Two switchable pixel-art models:** **`YORHA`** (stylized monochrome A2) and **`CHIBI`** (compact ultra-chibi A2 with hair-locked flyaways), both with smooth head-anchored **4-frame walk cycles**, idle, seated rest, sword slash, and crimson **Berserk (`B-MODE`)** aura.
+* **Pod 042 companion & canonical Route C dialogue:** Two-beat back-and-forth exchanges grounded in *NieR* lore (Pearl Harbor Descent, 2B, Pascal, Emil's Lunar Tears, N2's Tower, destroyed Bunker feed, and Ending E), with click-to-advance and ambient banter.
 * **3 switchable monochrome pixel-art backdrops:** **Lunar Void** (5-petal pixel Lunar Tears), **The Tower**, and **The Bunker**.
 * **Focus Protocol (Pomodoro 25/5 & 50/10):** A2 keeps watch during focus intervals and sits to rest during breaks; preferences and daily/total session counts persist automatically in `${PLUGIN_DATA}/state.json`.
 * **Synthetic YoRHa Terminal SFX:** muted by default, toggleable anytime (`SFX: OFF / ON`).
@@ -128,7 +128,7 @@ agy-nier/
 ├── README.md
 ├── mcp/a2-companion/dist/
 │   ├── server.mjs                     # Pre-bundled standalone Node MCP server
-│   └── app.html                       # Self-contained MCP App (Noir + Chibi sprites & SDK)
+│   └── app.html                       # Self-contained MCP App (YoRHa + Chibi sprites & SDK)
 ├── themes/
 │   ├── yorha-dark.json                # NieR:Automata (Trio Home + A2 Chat + Lunar Tears)
 │   ├── yorha-tower-dark.json          # NieR:Automata — The Tower (White Tower + A2 Chat + Lunar Tears)
