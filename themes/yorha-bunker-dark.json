@@ -54,11 +54,6 @@
       "src": "assets/chat-bunker-dark.jpg",
       "rendering": "auto",
       "opacity": 0.45
-    },
-    "chatColumn": {
-      "src": "assets/yorha-hud-dark.svg",
-      "rendering": "auto",
-      "opacity": 0.9
     }
   }
 }

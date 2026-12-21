@@ -56,9 +56,9 @@
       "opacity": 0.85
     },
     "chatColumn": {
-      "src": "assets/yorha-hud-dark.svg",
+      "src": "assets/lunar-tears-dark.svg",
       "rendering": "auto",
-      "opacity": 0.9
+      "opacity": 0.85
     }
   }
 }
