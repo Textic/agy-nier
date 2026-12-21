@@ -109,16 +109,16 @@
       .a2-breath { animation: idleBreath 2.4s steps(1, end) infinite; }
       .slash-arc { animation: slashGlint 72s ease-out infinite; transform-origin: 0px 0px; }
 
-      /* Pod 042 trailing shoulder glide + gentle hover bob + visor blink */
+      /* Pod 042 trailing shoulder glide (lowered cleanly into the empty band below chat text) */
       @keyframes podTrack {
-        0%, 39%   { transform: translate(-42px, -52px); }
-        41.5%, 63%{ transform: translate(42px, -52px); }
-        65.5%, 88%{ transform: translate(-38px, -40px); }
-        90%, 100% { transform: translate(-42px, -52px); }
+        0%, 39%   { transform: translate(-38px, -42px); }
+        41.5%, 63%{ transform: translate(38px, -42px); }
+        65.5%, 88%{ transform: translate(-36px, -34px); }
+        90%, 100% { transform: translate(-38px, -42px); }
       }
       @keyframes podBob {
         0%, 100% { transform: translateY(0px); }
-        50%      { transform: translateY(-4.5px); }
+        50%      { transform: translateY(-3.5px); }
       }
       @keyframes podVisor {
         0%, 84%   { opacity: 0; }
@@ -224,7 +224,7 @@
         .a2-flip { animation: none; transform: scaleX(1); }
         .st-walk, .st-idle, .st-slash, .slash-arc { animation: none; opacity: 0; }
         .st-sit { animation: none; opacity: 1; }
-        .pod-track { animation: none; transform: translate(-38px, -40px); }
+        .pod-track { animation: none; transform: translate(-36px, -34px); }
         .pod-bob, .pod-visor, .a2-breath { animation: none; }
         .b0a, .b0b, .b1, .b2, .b3, .b4, .b5, .b6, .b7, .b8 { animation: none; opacity: 0; }
       }
@@ -367,7 +367,7 @@
 
         <!-- Pod 042 hovering behind A2's shoulder -->
         <g class="pod-track">
-          <g class="pod-bob" transform="scale(0.72)">
+          <g class="pod-bob" transform="scale(0.68)">
             <image class="px" x="-16" y="-52" width="31" height="52" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAA0CAYAAAByxePMAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPHSURBVFhHvZgNkawwEIRPwklYCUhAAhKQgAQkIAEJSEDCSnhOePVlaJLMAmG5vZuq1EIume75TbivrxvSdd0yjsPi539d6rpeuq5dpmla2rb9WwKAt20TLP9zcKSuqwBcVdXfgz8ej4Xh5z8qTYOL2xDjvu+XcRjCb1U9gtU8E/t5msIvfx+Gfum7biE8Xt9bgnKUDUGpDebIdgMel3melnmelyfjqfEMcxBinddbFEusdhtYL9B//54BACADNwL8Bk+sc8Ebd0pyA2+apUmGldkYBp5AeT74mwGbt25bHkH1DCFiqhDsgxsBrCcPvO6iyPINPLHeQMd1nIND0usuShpzgTKXg3vg3O0fAI8W5+AeNA6Vn4HfjnkOvsU8A/fuT9y+1r7XXZRmB5y4R/BxmUbLeN7TQUlSFZDp++598D3LeVa3QymDNRCh5ql/BqSYD93uZ00mB5flQ+h+ZnWsdwsBoNb95s8lXAoeY/0ac+tu9vsL4HaTORoqNetyN9y+m3AJuA4aDxwz3rL9Hvh6nOZl5sHTePvxQ7fnoPE5Bz8moMPH6y5KerBE18cOl4MfERjvlVrq9nio2Nw++B6Bm+D+SI3gsvxo5ODMed1F4YKouFvWr17YYm7d6ww8vN+xHIEAF0UjUYdfSNC7AYnuX8fa20WMwR6v91AMML8Wf39/h6uyETEygcTOkas1/FZXr9eyMGxar8bp3VwESoN1jFx7QQQu1swdKU6J+Dn28ozVvHucXbGNtkGJpnjJE956S0LLBbmefGAt4eD49TgvYi42xbIiDUP8cuk2EIHr0kArpQpYG/au+z3Wi0ipxTt+/EUSZklqqazjWR8TKkN5qRh7lIXSCZste/0agaUu511djns8e1Vql2ONYtVkGuc9kSVpXoiwJWu9kfN7dwWFaYLhYr9Gsqc0ZnkEJX+UM359JmK6WnW6WO72Sn0VSJ9f9yLaSOx1G/VrUjkDJ8O5AVEBeDJdcyTB1XbzsG/qEoE9UR5w/JKE6LukRxkfb55T6Nt+XUnUA3Tmo6d4nscNIoAHLjJPRImbEuASWSw/K5l4J9fd+10CSEqAQVjtE+rk00mLaRbh0o/7u/ac9YGIgJLRvnCskfm1m9j/XiwEare8n246EO333fHUGIAse6uQNPynicPDl9gVEbjOCRHx6zZRL1frTQ+d4mYnajh6133hVAd/TFmLeSByttGJv5KlIUjndwVQHaO8owz2xeNyFRmhd7qgnzsVFkNA73diL0vliUuWS1JXwf4y80+IZf/7Fn9MPg3+HwOagT3aEhfuAAAAAElFTkSuQmCC"/>
             <rect class="pod-visor" x="1" y="-29" width="5" height="2" fill="#9CC2C7"/>
           </g>
@@ -375,7 +375,7 @@
 
         <!-- Chibi A2 (100% hair-locked 4-frame walk, idle, slash, sit) -->
         <g class="a2-flip">
-          <g transform="scale(0.88)">
+          <g transform="scale(0.84)">
             <g class="st-walk">
               <image class="px f-w1" x="-36" y="-80" width="66" height="80" href="data:image/png;base64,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"/>
               <image class="px f-w2" x="-36" y="-80" width="66" height="80" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEIAAABQCAYAAACtSqN4AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAy1SURBVHhe7ZsNdSpJEIUj4UmIhEhAAhIiAQlIiAQkICESkIAEHMyer27f7poayB8k5O1un1MH0tPTU3W7/oc8PPw/fs94edlOLy8v026X6OUl5kz1nr9+bDabJvQuBH59fZ1Op+M0nU7TNBVKc6wDMO6pe/5VY7vdTvvdbjoej9PJAp5OAQJ0PB6mw+F1fB4O/ZpogMKa/X7/d2kKGgDTcerTUnBO2p+se33dTwdACMDOUJsPEI/H6fD6+vu1BPVHA/LJVxqAAAIaMeYyMTcDowMlzeJetK7ycPcB8x0AM55OGcGycPq7fR50zTQHqppM05DQttPv0g5UO5tBBmGc9hyIAchSSM8DkE2pXofsXH8FGAsQsjAHO8Tltc8Q9wvIci054tf9/n6mgrOzii6ZB4SlBnyVbEZ1HjCsGVp36KH6R6IMD3F4WzB30gnWuW+hFFUUgV5jToD8ABA8qOcGZxzjguFCOuHl/Eco7iv3+kAwj/V69f0AMFA9a0MHozF0ySlW+ui6cySfkXyPtWKaIs+o/H7biFwhxjxFdoS4ZC6Z3gqN0JtJVgJD/imn51PULZXnm4/sG2b1wunU7dNzlfFsCpzcW0Ao4pTrySQq8Jm4Xvm++agnPrRBJzRjKp0UTGcg0Aic2yVBoQUQiby3s1PxNJ73rY4SR1TtsjOdGKoU2tDyDfsT4j5Fme73SRrgCp7mFyC3NYCRs1rmv9VXYHv1ZCAzYyE8b2adWXYgjsce52UeS/AMoPYdIAmwkT8Y1HpA7Fv5v9mA+RwhTKA/S4OriltbEuNuyGAe2ddkgbkH8GUiy+ea9vvdMLP2bO4nulUZbjLGqS8ZuWTPc23R3zRcbBqAwbxAWuYkmCMCVVOc+xsBm9cIiG/wE/QZznl55ki1z13z9Ww2rIVBgEOLAGXZlBnUO1utx2FSHqH7BC57DsABlmdVOa4el4BwuVzn59clBALDsNeH6u9ektOspKiAxgHIXLOa/2haIHDnfADGzQuxS0DIPi8D4S6UhNbp5n3wHxGNzmqFgICkPfIpNovuhFtfgr3sS7TfadpuNrcFYrsFiMRkC2vvA7ETGK1Mztmg93lLKxDUwkffkl5oihLWgnk4FsDeu8py1cCWe+hKD0PQiPdnT7RpDH6hdbJtSo4krOH+0JSWVlfNy1rEvewlTVPfEzDkMAcQ1iIAr7JcNYz8YFJlrxu11T69xvadhQnGw2nqWv5b1+dZqHqhMgHWAoSjiQ4DPrRXBgJT8vcqz5fG8/NzByELnMPmJSAAwBlp1SjmQrDdLqIH5hdm0CLKeI5OvQPX/IY1w0BA4uUQa+Bbzz7cphCLTlRzXF0zDuoEjczxHBDNm7cCC6ZWq1Wn9Xodc9i2nWKEyvbdDg/BbIIAheMee6zibwRViNV6KMtwtdPklADBTFi99fJGPYVzoWsAsZs2m+fp6elpenx8nFarp/huYg56fl53jQvn2aKNw6Pyj93s3hXU9uP0zQOf7FVluWqgvmzq0OUHWTs4UUWDc85SPoLrCMvJsQdMmwAJzeB0rWHOFOVc5VT51FppgNR+E8Qcf9vUFFVuBASMixFUUQ8VALx6k6PyO03+nmlESpPt3UN9I50+xXfAyYDIIQ4QHW6HT1DkgQ8DGGa030+btodDLHOsrzJ9eiCg1Pmxb0b8tspJheXZ5Z23MzX2dWmPfIlNi8FefJc26SWxrlVnKqfnPGM4Vb1NR9u4B/tnToek6AQgc6k+OdjUzik3QXsyNCt+VPcbCPsPCT3CbQ5rUn1FAO6R7cN8NatBPDcEb2DYX+h5pNECsx/I6Xh9Kx+nJQeHCq7DtpmP4uhMit2ZJJSm3F+RRD2IkX2qtOa6Tcu1x7nyfpAigSOKTFI5AvvZTAY4N2rV5dDGd/kL2Xdl0l5eTI7Ul8+w72ZO51JomVkVuq4RCcS2vt+jOfxDP4h2X5Xpy4OQJDDwyuugzmBiPoBIJ5tTbV+zCdhcPkXvAiUgBuiar/JcNQAjh7fnDsbQDNcbbrZUYcOBNe8fKe87gn2OlMxZI+SkBUaV5erx+PhHMXuzaYmP0u2gFjUcOZQhpv5h8iH5tD5CbtzU+UwRMVoeY2ctx3ujlLqOMJPVqvsMgeHmqtTev5WKRKu05qKG6KXz0s9UctS5BJ57mwgdKXrUPFoPf/YXVY6rBwKiDfYVBsP1xkiM1i00zlNu7uc+5Q+OLO8DMl/j5q7AV1Kmnym52OK5nedbd6aUtEwhzJ8/MhPoKeoGAWL7R1hHEE7Kp2fG8TfKCpVl5hNn3SXiuqKT6pYw1UiqpA32S8xV/m82fCLu/6lwUr6PuXAizJN8KbGRY8Sn8OmCzemyQcLxco/jvwk/k0vr2Gu77fWF93cN47B8dSb51nDam0/OYHD62D2MuYrMDDIfbbVWSElr5NhCo1pEYm9HHbQKgb2/1X+AKCCtBXaSscd3vcOAKZ9m2Ht7QcPfrhRh3gkXdQnMczLOGH2azBEF+G6QrFmOOnayfAKUIxRAZI0REArTcs6jvsg+4mbDGjCvIdAIOSiBQC+A8lq5hk9ypup72bUAUB5hDcHnMC8fMP/RmXsMPEt+aJiQaw7vyRrzWuX48sC244Vt70gJBP6Ww5MfGJrw1BMmz0kAMRzMtlbdPByeuok44gx6jr24FiG6hecKsNN6Hxb7V3m+NHI94PwgO0sDAFnF3S2CeZynIwmMsx/fAbQWVWiF/UHuOpkMBBoGGGiVzS2bh4GwP/tyIiVH1CrAaepJEkJaG1Ts6Dtre+LUOlSYB2TmmbOX5xMQMhDhaw5SfwN7jgAhnGoPlwMIPgcIrcfZumlVxg8Phyk7Oav20I5kIi2KBAOtL4CwYSItlzAYSr74TotOPyKxCjPnEw9tWi+ByGB43QDCZjHahl0rbhVB0AZndUp3c3mtv2U643QcFvmOnVsQt9YAxDmATSILewkIE44VQDIQwzxU6ltLpLk3AINNrcp+kKvG+Lv1BLOayjFK6AADbQhnN7pIFgYKIN4xDZOjEU53OM2RT8RBtZ8rcz34vTbJ4tSc1g5tGOEzO6cMRAYjss5Wk4SNtxfI+WQvUstJ8tyfVgHL58hsKxA+rPz+gutz6T4x/JJEQje0DUR7Ics8aBsAq6pBydmhweCTqFKFPEdoSv7bkQXzYp/8LGusTYLvVaYvDQut1FcOcfQh50BErtD9xGDO+YHDqdXbkSSHTAv3Fnm9gJQjngPhXOLKqOHB5jYLHhDq13KLSIiSGoYpdK0YIBA5qiA+YdZkIBbrLpBTeL77PptifgnM4d0kapCMKMQJCDmmUXNU/zD3Ew2IaN4o3GVBVIco+8RP5KjxHrF2Dp5ARVutuS7A5CRvBoRCkZH33EeAyABkQeRElTqzls+PaoX8hJys/3YTSGaqegZAOMSrgXDF6bdTzLHpW0DkXMLgVSH4VDr+qMKrRaS69jy5FpFJ5T1tpnw6bN9EIwKIyBxVMjMXGnHGNCJ09XxCvoTQVU8Z5hX/n3voVENG/qSur8R1Odl1v9/zPNdv5cS/EsGr8gcPn1adG8mVgWhgdPMY0SILAVngbOf+fM9XeA/dP4CwH/IbMPOKaVibrxoIq2pvJCaRrLR3CNaCYR5yVpdOlzm0q0aKOSDL+8Y6ZaAGsgPH3OPjwgxuog0M1KtqBCqf2/cz82h2eh4ICemM0CA7IuXTrgAYJAvunoS1Iu4JbZs3bOEj/33VQNXqA0B6VnmWH4LyvZ66/6buCPt1xzr9WH2ZVwxNcbQBPPcvHHoF0NPthL40sml4OGFx2AIEldgCxiaQiRNCG7g/2nLlhQ37AUYW0N9V+I2fB+aq1b+SmTH4k8ONXAGh/oNMZICjslpdaOYyw+5RhpDpv3oQzgBwbwbL9yqMqidafcNdRjRZ0z+rh8CpN+CocuknPAiNUDYh1xDs476GGzH5/ijF2ysBvs93vcPgNGrYYmTfgVDONfIahu0f9bb2OCOtfib7gUit249SMMn5rj883BWq8wxrAUI5969rPOz5BYJs3mAwT6Riv3zyeiGkrNchm/XznX9ovGWbCJ9b6lVj8vCpZ62wRgSQZ4Dgu18JwIejFs3d+e53HpjDR+N4aEPqVxoIHGZUls3McI71XgBypitAqD7vbCpfHSMMDh/BnE8aITn5rBF5ALibSKxVOf4LfMdnR84HrA1+aTw0Yh/+ot6bR2gHITjlJy4Y/4oxB0IO8uHhQUCkX/TW+94afl1410TrsyObht+DyD+0jjg/eL1XRPjpkVNxyC+ADMR7ZvGvHAj9PxANCLXp/+NAMNx3dAi9W9Z47+HfQDhJApT/pFa49kAz/COy7wLiH3jHFTcTvd5BAAAAAElFTkSuQmCC"/>
@@ -400,95 +400,95 @@
           </g>
         </g>
 
-        <!-- Upright YoRHa Route C Speech Bubbles (outside a2-flip so text never mirrors!) -->
-        <!-- Opening Exchange (3s in while walking right around x=240..420 -> shifted right slightly, safe!) -->
-        <g class="b0a" transform="translate(88, -106)">
-          <rect class="bbl-bg" x="-172" y="-24" width="344" height="24" rx="5"/>
-          <polygon points="-135,-0.8 -125,-0.8 -130,5" fill="#161513" fill-opacity="0.90"/>
-          <path d="M-135,0 L-130,5 L-125,0" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
-          <rect class="bbl-tag-bg" x="-166" y="-19.5" width="46" height="15" rx="3"/>
-          <text class="bbl-tag" x="-143" y="-9.5" text-anchor="middle">POD 042</text>
-          <text class="bbl-txt" x="-114" y="-9">Report: Perimeter clear. Lunar Tears nominal.</text>
+        <!-- Upright YoRHa Route C Speech Bubbles placed BESIDE A2/Pod 042 in the empty band below chat text! -->
+        <!-- Opening Exchange (walking right around x=220..420 -> bubble to the RIGHT of A2, y=-44..-20) -->
+        <g class="b0a" transform="translate(36, -34)">
+          <rect class="bbl-bg" x="0" y="-12" width="336" height="22" rx="5"/>
+          <polygon points="0.8,-4 0.8,4 -5,0" fill="#161513" fill-opacity="0.90"/>
+          <path d="M0,-4 L-5,0 L0,4" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
+          <rect class="bbl-tag-bg" x="6" y="-8" width="46" height="14" rx="3"/>
+          <text class="bbl-tag" x="29" y="2" text-anchor="middle">POD 042</text>
+          <text class="bbl-txt" x="58" y="2">Report: Perimeter clear. Lunar Tears nominal.</text>
         </g>
-        <g class="b0b" transform="translate(36, -106)">
-          <rect class="bbl-bg" x="-98" y="-24" width="196" height="24" rx="5"/>
-          <polygon points="-41,-0.8 -31,-0.8 -36,5" fill="#161513" fill-opacity="0.90"/>
-          <path d="M-41,0 L-36,5 L-31,0" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
-          <rect class="bbl-tag-bg" x="-92" y="-19.5" width="22" height="15" rx="3"/>
-          <text class="bbl-tag" x="-81" y="-9.5" text-anchor="middle">A2</text>
-          <text class="bbl-txt" x="-64" y="-9">Still quiet. Fine by me.</text>
-        </g>
-
-        <!-- Exchange 1 (at right end x=695 -> shifted left so zero right-edge clip) -->
-        <g class="b1" transform="translate(-156, -106)">
-          <rect class="bbl-bg" x="-176" y="-24" width="352" height="24" rx="5"/>
-          <polygon points="108,-0.8 118,-0.8 113,5" fill="#161513" fill-opacity="0.90"/>
-          <path d="M108,0 L113,5 L118,0" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
-          <rect class="bbl-tag-bg" x="-170" y="-19.5" width="46" height="15" rx="3"/>
-          <text class="bbl-tag" x="-147" y="-9.5" text-anchor="middle">POD 042</text>
-          <text class="bbl-txt" x="-118" y="-9">Query: Legend says a Lunar Tear grants wishes.</text>
-        </g>
-        <g class="b2" transform="translate(-132, -106)">
-          <rect class="bbl-bg" x="-162" y="-24" width="324" height="24" rx="5"/>
-          <polygon points="127,-0.8 137,-0.8 132,5" fill="#161513" fill-opacity="0.90"/>
-          <path d="M127,0 L132,5 L137,0" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
-          <rect class="bbl-tag-bg" x="-156" y="-19.5" width="22" height="15" rx="3"/>
-          <text class="bbl-tag" x="-145" y="-9.5" text-anchor="middle">A2</text>
-          <text class="bbl-txt" x="-128" y="-9">Shut up, Pod. Wishes never brought No. 4 back.</text>
-        </g>
-        <g class="b3" transform="translate(-122, -106)">
-          <rect class="bbl-bg" x="-148" y="-24" width="296" height="24" rx="5"/>
-          <polygon points="117,-0.8 127,-0.8 122,5" fill="#161513" fill-opacity="0.90"/>
-          <path d="M117,0 L122,5 L127,0" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
-          <rect class="bbl-tag-bg" x="-142" y="-19.5" width="22" height="15" rx="3"/>
-          <text class="bbl-tag" x="-131" y="-9.5" text-anchor="middle">A2</text>
-          <text class="bbl-txt" x="-114" y="-9">Virtuous Contract's edge is still sharp.</text>
+        <g class="b0b" transform="translate(36, -34)">
+          <rect class="bbl-bg" x="0" y="-12" width="192" height="22" rx="5"/>
+          <polygon points="0.8,-4 0.8,4 -5,0" fill="#161513" fill-opacity="0.90"/>
+          <path d="M0,-4 L-5,0 L0,4" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
+          <rect class="bbl-tag-bg" x="6" y="-8" width="22" height="14" rx="3"/>
+          <text class="bbl-tag" x="17" y="2" text-anchor="middle">A2</text>
+          <text class="bbl-txt" x="34" y="2">Still quiet. Fine by me.</text>
         </g>
 
-        <!-- Exchange 2 (mid-walk back around x=450 -> centered cleanly!) -->
-        <g class="b4" transform="translate(0, -106)">
-          <rect class="bbl-bg" x="-162" y="-24" width="324" height="24" rx="5"/>
-          <polygon points="36,-0.8 46,-0.8 41,5" fill="#161513" fill-opacity="0.90"/>
-          <path d="M36,0 L41,5 L46,0" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
-          <rect class="bbl-tag-bg" x="-156" y="-19.5" width="46" height="15" rx="3"/>
-          <text class="bbl-tag" x="-133" y="-9.5" text-anchor="middle">POD 042</text>
-          <text class="bbl-txt" x="-104" y="-9">Notice: Long hair increases drag by 2.4%.</text>
+        <!-- Exchange 1 (at right end x=695 -> bubble to the LEFT of Pod 042 / A2 so zero right-edge clip) -->
+        <g class="b1" transform="translate(-62, -40)">
+          <rect class="bbl-bg" x="-346" y="-12" width="346" height="22" rx="5"/>
+          <polygon points="-0.8,-4 -0.8,4 5,0" fill="#161513" fill-opacity="0.90"/>
+          <path d="M0,-4 L5,0 L0,4" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
+          <rect class="bbl-tag-bg" x="-340" y="-8" width="46" height="14" rx="3"/>
+          <text class="bbl-tag" x="-317" y="2" text-anchor="middle">POD 042</text>
+          <text class="bbl-txt" x="-288" y="2">Query: Legend says a Lunar Tear grants wishes.</text>
         </g>
-        <g class="b5" transform="translate(0, -106)">
-          <rect class="bbl-bg" x="-164" y="-24" width="328" height="24" rx="5"/>
-          <polygon points="-5,-0.8 5,-0.8 0,5" fill="#161513" fill-opacity="0.90"/>
-          <path d="M-5,0 L0,5 L5,0" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
-          <rect class="bbl-tag-bg" x="-158" y="-19.5" width="22" height="15" rx="3"/>
-          <text class="bbl-tag" x="-147" y="-9.5" text-anchor="middle">A2</text>
-          <text class="bbl-txt" x="-130" y="-9">Touch my hair and I turn you into scrap, Pod.</text>
+        <g class="b2" transform="translate(-38, -32)">
+          <rect class="bbl-bg" x="-320" y="-12" width="320" height="22" rx="5"/>
+          <polygon points="-0.8,-4 -0.8,4 5,0" fill="#161513" fill-opacity="0.90"/>
+          <path d="M0,-4 L5,0 L0,4" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
+          <rect class="bbl-tag-bg" x="-314" y="-8" width="22" height="14" rx="3"/>
+          <text class="bbl-tag" x="-303" y="2" text-anchor="middle">A2</text>
+          <text class="bbl-txt" x="-286" y="2">Shut up, Pod. Wishes never brought No. 4 back.</text>
         </g>
-
-        <!-- Exchange 3 (resting at left end x=135 -> shifted right so zero left-edge clip) -->
-        <g class="b6" transform="translate(132, -96)">
-          <rect class="bbl-bg" x="-174" y="-24" width="348" height="24" rx="5"/>
-          <polygon points="-164,-0.8 -154,-0.8 -159,5" fill="#161513" fill-opacity="0.90"/>
-          <path d="M-164,0 L-159,5 L-154,0" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
-          <rect class="bbl-tag-bg" x="-168" y="-19.5" width="46" height="15" rx="3"/>
-          <text class="bbl-tag" x="-145" y="-9.5" text-anchor="middle">POD 042</text>
-          <text class="bbl-txt" x="-116" y="-9">Proposal: Rest optical sensors. Take a break.</text>
-        </g>
-        <g class="b7" transform="translate(104, -96)">
-          <rect class="bbl-bg" x="-132" y="-24" width="264" height="24" rx="5"/>
-          <polygon points="-109,-0.8 -99,-0.8 -104,5" fill="#161513" fill-opacity="0.90"/>
-          <path d="M-109,0 L-104,5 L-99,0" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
-          <rect class="bbl-tag-bg" x="-126" y="-19.5" width="22" height="15" rx="3"/>
-          <text class="bbl-tag" x="-115" y="-9.5" text-anchor="middle">A2</text>
-          <text class="bbl-txt" x="-98" y="-9">Shut up, Pod. ...Just five minutes.</text>
+        <g class="b3" transform="translate(-38, -32)">
+          <rect class="bbl-bg" x="-292" y="-12" width="292" height="22" rx="5"/>
+          <polygon points="-0.8,-4 -0.8,4 5,0" fill="#161513" fill-opacity="0.90"/>
+          <path d="M0,-4 L5,0 L0,4" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
+          <rect class="bbl-tag-bg" x="-286" y="-8" width="22" height="14" rx="3"/>
+          <text class="bbl-tag" x="-275" y="2" text-anchor="middle">A2</text>
+          <text class="bbl-txt" x="-258" y="2">Virtuous Contract's edge is still sharp.</text>
         </g>
 
-        <!-- Exchange 4 (standing up at x=135 -> Ending E quote!) -->
-        <g class="b8" transform="translate(128, -106)">
-          <rect class="bbl-bg" x="-170" y="-24" width="340" height="24" rx="5"/>
-          <polygon points="-162,-0.8 -152,-0.8 -157,5" fill="#161513" fill-opacity="0.90"/>
-          <path d="M-162,0 L-157,5 L-152,0" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
-          <rect class="bbl-tag-bg" x="-164" y="-19.5" width="46" height="15" rx="3"/>
-          <text class="bbl-tag" x="-141" y="-9.5" text-anchor="middle">POD 042</text>
-          <text class="bbl-txt" x="-112" y="-9">A future is not given. Take it for yourself.</text>
+        <!-- Exchange 2 (mid-walk left around x=540..360 -> bubbles cleanly to the LEFT of A2 so zero right-edge clip!) -->
+        <g class="b4" transform="translate(-38, -36)">
+          <rect class="bbl-bg" x="-320" y="-12" width="320" height="22" rx="5"/>
+          <polygon points="-0.8,-4 -0.8,4 5,0" fill="#161513" fill-opacity="0.90"/>
+          <path d="M0,-4 L5,0 L0,4" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
+          <rect class="bbl-tag-bg" x="-314" y="-8" width="46" height="14" rx="3"/>
+          <text class="bbl-tag" x="-291" y="2" text-anchor="middle">POD 042</text>
+          <text class="bbl-txt" x="-262" y="2">Notice: Long hair increases drag by 2.4%.</text>
+        </g>
+        <g class="b5" transform="translate(-38, -32)">
+          <rect class="bbl-bg" x="-322" y="-12" width="322" height="22" rx="5"/>
+          <polygon points="-0.8,-4 -0.8,4 5,0" fill="#161513" fill-opacity="0.90"/>
+          <path d="M0,-4 L5,0 L0,4" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
+          <rect class="bbl-tag-bg" x="-316" y="-8" width="22" height="14" rx="3"/>
+          <text class="bbl-tag" x="-305" y="2" text-anchor="middle">A2</text>
+          <text class="bbl-txt" x="-288" y="2">Touch my hair and I turn you into scrap, Pod.</text>
+        </g>
+
+        <!-- Exchange 3 (resting at left end x=135 -> bubble to the RIGHT of A2, cleanly below & right of 1m ago bar!) -->
+        <g class="b6" transform="translate(38, -32)">
+          <rect class="bbl-bg" x="0" y="-12" width="342" height="22" rx="5"/>
+          <polygon points="0.8,-4 0.8,4 -5,0" fill="#161513" fill-opacity="0.90"/>
+          <path d="M0,-4 L-5,0 L0,4" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
+          <rect class="bbl-tag-bg" x="6" y="-8" width="46" height="14" rx="3"/>
+          <text class="bbl-tag" x="29" y="2" text-anchor="middle">POD 042</text>
+          <text class="bbl-txt" x="58" y="2">Proposal: Rest optical sensors. Take a break.</text>
+        </g>
+        <g class="b7" transform="translate(38, -28)">
+          <rect class="bbl-bg" x="0" y="-12" width="260" height="22" rx="5"/>
+          <polygon points="0.8,-4 0.8,4 -5,0" fill="#161513" fill-opacity="0.90"/>
+          <path d="M0,-4 L-5,0 L0,4" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
+          <rect class="bbl-tag-bg" x="6" y="-8" width="22" height="14" rx="3"/>
+          <text class="bbl-tag" x="17" y="2" text-anchor="middle">A2</text>
+          <text class="bbl-txt" x="34" y="2">Shut up, Pod. ...Just five minutes.</text>
+        </g>
+
+        <!-- Exchange 4 (standing up at x=135 -> Ending E quote, cleanly to the RIGHT!) -->
+        <g class="b8" transform="translate(38, -34)">
+          <rect class="bbl-bg" x="0" y="-12" width="334" height="22" rx="5"/>
+          <polygon points="0.8,-4 0.8,4 -5,0" fill="#161513" fill-opacity="0.90"/>
+          <path d="M0,-4 L-5,0 L0,4" fill="none" stroke="#DED8C3" stroke-opacity="0.48" stroke-width="1"/>
+          <rect class="bbl-tag-bg" x="6" y="-8" width="46" height="14" rx="3"/>
+          <text class="bbl-tag" x="29" y="2" text-anchor="middle">POD 042</text>
+          <text class="bbl-txt" x="58" y="2">A future is not given. Take it for yourself.</text>
         </g>
       </g>
     </svg>
