@@ -1,15 +1,15 @@
 {
   "name": "nier-automata-yorha",
   "displayName": "NieR:Automata — YoRHa",
-  "description": "Dark monochrome NieR:Automata YoRHa UI themes (YoRHa Trio, responsive auto-hiding A2 stencil chat, floating 5-petal Lunar Tears + native animated chat mascot, White Tower, Bunker) plus the interactive pixel-art NieR MCP App companion with YoRHa/Chibi models and Pomodoro focus protocol.",
-  "version": "2.0.0",
+  "description": "Dark monochrome NieR:Automata YoRHa UI themes (YoRHa Trio, responsive auto-hiding A2 stencil chat, floating 5-petal Lunar Tears + live-synced animated chat mascot, White Tower, Bunker) plus the interactive pixel-art NieR MCP App companion featuring A2, 2B, Kainé + Grimoire Weiss, and Devola & Popola with dynamic per-character outfits, YoRHa/Chibi models, and Pomodoro focus protocol.",
+  "version": "3.0.0",
   "author": "Textic",
   "homepage": "https://github.com/Textic/agy-nier",
   "repository": "https://github.com/Textic/agy-nier",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Open the NieR pixel-art companion in the side pane",
-    "Switch the NieR companion to Chibi mode or change the backdrop scene",
+    "Switch the NieR companion to 2B, Kainé, Devola & Popola, or change outfits and models",
     "Disable or adjust the opacity and speed of the floating Lunar Tears in my NieR:Automata theme"
   ]
 }

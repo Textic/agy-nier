@@ -6,7 +6,7 @@
 
 <p align="center">
   <em>Glory to Mankind.</em><br/>
-  Dark monochrome UI themes, custom noir wallpapers, floating 5-petal Lunar Tears particles, and an interactive pixel-art <strong>Unit A2 // Pod 042</strong> MCP App companion for Google Antigravity.
+  Dark monochrome UI themes, custom noir wallpapers, floating 5-petal Lunar Tears particles, and an interactive pixel-art <strong>NieR Companion</strong> MCP App (<strong>A2</strong>, <strong>2B</strong>, <strong>Kainé + Grimoire Weiss</strong>, and <strong>Devola &amp; Popola</strong>) for Google Antigravity.
 </p>
 
 ---
@@ -17,23 +17,32 @@ Built on warm Bunker obsidian (`#161513`), brushed charcoal cards (`#23211D`), c
 
 | Preset Label | Mode | Home Wallpaper | Chat Wallpaper | Chat Margins & Mascot (`chatColumn`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **`NieR:Automata`** | Dark | YoRHa Trio Key Art (`home-trio-dark.jpg`) | Responsive A2 Stencil Noir (`chat-a2-stencil-dark.svg`) | Floating Lunar Tears + Native Animated Chibi A2 & Pod 042 (`lunar-tears-dark.svg`) |
-| **`NieR:Automata — The Tower`** | Dark | The White Tower (`home-tower-dark.jpg`) | Responsive A2 Stencil Noir (`chat-a2-stencil-dark.svg`) | Floating Lunar Tears + Native Animated Chibi A2 & Pod 042 (`lunar-tears-dark.svg`) |
+| **`NieR:Automata`** | Dark | YoRHa Trio Key Art (`home-trio-dark.jpg`) | Responsive A2 Stencil Noir (`chat-a2-stencil-dark.svg`) | Floating Lunar Tears + Live-Synced Animated NieR Chat Mascot (`lunar-tears-dark.svg`) |
+| **`NieR:Automata — The Tower`** | Dark | The White Tower (`home-tower-dark.jpg`) | Responsive A2 Stencil Noir (`chat-a2-stencil-dark.svg`) | Floating Lunar Tears + Live-Synced Animated NieR Chat Mascot (`lunar-tears-dark.svg`) |
 | **`NieR:Automata — Bunker`** | Dark | The Bunker in Orbit (`home-bunker-dark.jpg`) | Bunker Command Room (`chat-bunker-dark.jpg`) | *(None)* |
 
-*`chat-a2-stencil-dark.svg` uses native SVG CSS `@media` queries to anchor A2 cleanly in the bottom-right corner without cropping and smoothly fade out (`140ms`) whenever a side panel narrows the conversation pane. `lunar-tears-dark.svg` runs 100% natively inside Antigravity (zero external processes or scripts) with floating 5-petal Lunar Tears in the margins and an animated pixel-art **Chibi A2 & Pod 042** patrolling right above your chat input box with Route C dialogue bubbles.*
+*`chat-a2-stencil-dark.svg` uses native SVG CSS `@media` queries to anchor A2 cleanly in the bottom-right corner without cropping and smoothly fade out (`140ms`) whenever a side panel narrows the conversation pane. `lunar-tears-dark.svg` runs 100% natively inside Antigravity (zero external processes or scripts) with floating 5-petal Lunar Tears in the margins and your active **NieR** character + companion patrolling right above your chat input box with canonical side-mounted dialogue bubbles.*
 
 ---
 
-## Interactive MCP App: NieR Companion
+## Interactive MCP App: NieR Companion (`v3.0.0`)
 
 Open **NieR** directly from the **side pane `+` menu** or the **left sidebar** (requires Node.js 20+; zero `npm install` needed — both server and UI are pre-bundled).
 
-* **Two switchable pixel-art models:** **`YORHA`** (stylized monochrome A2) and **`CHIBI`** (compact ultra-chibi A2 with hair-locked flyaways), both with smooth head-anchored **4-frame walk cycles**, idle, seated rest, sword slash, and crimson **Berserk (`B-MODE`)** aura.
-* **Pod 042 companion & canonical Route C dialogue:** Two-beat back-and-forth exchanges grounded in *NieR* lore (Pearl Harbor Descent, 2B, Pascal, Emil's Lunar Tears, N2's Tower, destroyed Bunker feed, and Ending E), with click-to-advance and ambient banter.
-* **3 switchable monochrome pixel-art backdrops:** **Lunar Void** (5-petal pixel Lunar Tears), **The Tower**, and **The Bunker**.
-* **Focus Protocol (Pomodoro 25/5 & 50/10):** A2 keeps watch during focus intervals and sits to rest during breaks; preferences and daily/total session counts persist automatically in `${PLUGIN_DATA}/state.json`.
-* **Live Chat Mascot Toggle (`CHAT: ON / OFF`):** One-click header button (0 tokens) to show or hide the animated mascot walking above your chat input while keeping the floating Lunar Tears active.
+### Playable Roster & Dynamic Outfits
+
+| Unit | Companion | Selectable Outfits | Models |
+| :--- | :--- | :--- | :--- |
+| **`A2`** | **Pod 042** | `ORIGINAL` · `SHORT HAIR` · `SELF-DESTRUCT` | `YORHA` & `CHIBI` |
+| **`2B`** | **Pod 042** | `YORHA` · `NO VISOR` · `SELF-DESTRUCT` | `YORHA` & `CHIBI` |
+| **`KAINÉ`** | **Grimoire Weiss** *(animated open/closed)* | `REPLICANT` · `YORHA` | `YORHA` & `CHIBI` |
+| **`DEVOLA & POPOLA`** | **Popola** *(walks, sits & casts beside Devola)* | `AUTOMATA` · `REPLICANT` | `YORHA` & `CHIBI` |
+
+* **Hair-locked 4-frame walks & full poses:** Every character & outfit includes both **`YORHA`** (tall stylized) and **`CHIBI`** (compact ultra-chibi) sprites with smooth head-anchored **4-frame walk cycles**, idle, seated rest, weapon slash/cast, and crimson **Berserk / Shade / Overdrive** aura.
+* **Live Chat Mascot Sync (`CHAT: ON / OFF`):** Choosing any unit, outfit, or model (`YORHA` / `CHIBI`) inside **NieR** instantly hot-swaps the animated mascot patrolling right above your Antigravity chat composer (0 extra tokens, 100% native SVG, no restart needed).
+* **Canonical *NieR:Automata* & *NieR Replicant* banter:** Two-beat exchanges tailored to each unit, outfit, and backdrop (click the dialogue bar to advance).
+* **3 monochrome pixel-art backdrops:** **Lunar Void**, **The Tower**, and **The Bunker**.
+* **Focus Protocol (Pomodoro 25/5 & 50/10):** Your active unit keeps watch during focus intervals and sits to rest during breaks; preferences and session counts persist automatically in `${PLUGIN_DATA}/state.json`.
 * **Synthetic YoRHa Terminal SFX:** muted by default, toggleable anytime (`SFX: OFF / ON`).
 
 ---
@@ -70,7 +79,7 @@ git clone https://github.com/Textic/agy-nier.git "$env:USERPROFILE\.gemini\confi
 git clone https://github.com/Textic/agy-nier.git ~/.gemini/config/plugins/nier-automata-yorha
 ```
 
-### Applying the Theme & Opening Unit A2
+### Applying the Theme & Opening NieR
 
 1. Open Antigravity and go to **Settings > Appearance > Preset** (or open **NieR:Automata — YoRHa** under **Customizations > Plugins** and click **Apply**).
 2. Choose **`NieR:Automata`**, **`NieR:Automata — The Tower`**, or **`NieR:Automata — Bunker`**.
@@ -125,11 +134,12 @@ To turn them back on later, add `"chatColumn"` back:
 ```text
 agy-nier/
 ├── plugin.json                        # Antigravity plugin manifest
-├── mcp_config.json                    # Unit A2 companion MCP server definition
+├── mcp_config.json                    # NieR companion MCP server definition
 ├── README.md
 ├── mcp/a2-companion/dist/
-│   ├── server.mjs                     # Pre-bundled standalone Node MCP server
-│   └── app.html                       # Self-contained MCP App (YoRHa + Chibi sprites & SDK)
+│   ├── server.mjs                     # Pre-bundled standalone Node MCP server (live chat SVG sync)
+│   ├── app.html                       # Self-contained MCP App (all 4 units, outfits, YoRHa + Chibi & SDK)
+│   └── roster_sprites.json            # 172 head-anchored pixel sprites for live chat SVG rendering
 ├── themes/
 │   ├── yorha-dark.json                # NieR:Automata (Trio Home + A2 Chat + Lunar Tears & Chibi A2)
 │   ├── yorha-tower-dark.json          # NieR:Automata — The Tower (White Tower + A2 Chat + Lunar Tears & Chibi A2)
