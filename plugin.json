@@ -1,15 +1,15 @@
 {
   "name": "nier-automata-yorha",
   "displayName": "NieR:Automata — YoRHa",
-  "description": "Dark monochrome NieR:Automata YoRHa UI themes featuring the YoRHa Trio key art, responsive auto-hiding A2 stencil chat wallpaper, floating 5-petal Lunar Tears particles, The White Tower, and The Bunker.",
-  "version": "1.5.0",
+  "description": "Dark monochrome NieR:Automata YoRHa UI themes (YoRHa Trio, responsive auto-hiding A2 stencil chat, floating 5-petal Lunar Tears, White Tower, Bunker) plus an interactive pixel-art Unit A2 & Pod 042 MCP App companion with Noir/Chibi models and Pomodoro focus protocol.",
+  "version": "2.0.0",
   "author": "Textic",
   "homepage": "https://github.com/Textic/agy-nier",
   "repository": "https://github.com/Textic/agy-nier",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Disable or adjust the opacity and speed of the floating Lunar Tears in my NieR:Automata theme",
-    "Adjust the position, fade speed, or opacity of the A2 stencil chat wallpaper",
-    "Add another dark monochrome NieR:Automata preset to the plugin"
+    "Open the Unit A2 pixel-art companion in the side pane",
+    "Switch Unit A2 to Chibi mode or change the companion backdrop scene",
+    "Disable or adjust the opacity and speed of the floating Lunar Tears in my NieR:Automata theme"
   ]
 }

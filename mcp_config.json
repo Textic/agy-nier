@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "nier-a2-companion": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/mcp/a2-companion/dist/server.mjs",
+        "--data_dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

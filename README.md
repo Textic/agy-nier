@@ -6,7 +6,7 @@
 
 <p align="center">
   <em>Glory to Mankind.</em><br/>
-  Dark monochrome UI themes, custom noir wallpapers, responsive auto-hiding A2 stencil chat backdrop, floating 5-petal Lunar Tears particles, and high-contrast syntax palettes for Google Antigravity.
+  Dark monochrome UI themes, custom noir wallpapers, floating 5-petal Lunar Tears particles, and an interactive pixel-art <strong>Unit A2 // Pod 042</strong> MCP App companion for Google Antigravity.
 </p>
 
 ---
@@ -21,7 +21,19 @@ Built on warm Bunker obsidian (`#161513`), brushed charcoal cards (`#23211D`), c
 | **`NieR:Automata — The Tower`** | Dark | The White Tower (`home-tower-dark.jpg`) | Responsive A2 Stencil Noir (`chat-a2-stencil-dark.svg`) | Floating Lunar Tears (`lunar-tears-dark.svg`) |
 | **`NieR:Automata — Bunker`** | Dark | The Bunker in Orbit (`home-bunker-dark.jpg`) | Bunker Command Room (`chat-bunker-dark.jpg`) | *(None)* |
 
-*Note: `chat-a2-stencil-dark.svg` uses native SVG CSS `@media` queries to anchor A2 to the bottom-right corner without cropping and smoothly fade out (`140ms`) whenever a side panel narrows the conversation pane.*
+*`chat-a2-stencil-dark.svg` uses native SVG CSS `@media` queries to anchor A2 cleanly in the bottom-right corner without cropping and smoothly fade out (`140ms`) whenever a side panel narrows the conversation pane.*
+
+---
+
+## Interactive MCP App: Unit A2 // Pod 042
+
+Open **Unit A2** directly from the **side pane `+` menu** or the **left sidebar** (requires Node.js 20+; zero `npm install` needed — both server and UI are pre-bundled).
+
+* **Two switchable pixel-art models:** **`NOIR`** (stylized monochrome A2) and **`CHIBI`** (compact super-deformed A2), both with smooth head-anchored **4-frame walk cycles**, idle, seated rest, sword slash, and crimson **Berserk (`B-MODE`)** aura.
+* **Pod 042 companion & Route C dialogue:** Pod 042 hovers nearby with dry YoRHa terminal quips (`"Proposal: Take a break."` / `"Shut up, Pod."`).
+* **3 switchable monochrome pixel-art backdrops:** **Lunar Void** (5-petal pixel Lunar Tears), **The Tower**, and **The Bunker**.
+* **Focus Protocol (Pomodoro 25/5 & 50/10):** A2 keeps watch during focus intervals and sits to rest during breaks; preferences and daily/total session counts persist automatically in `${PLUGIN_DATA}/state.json`.
+* **Synthetic YoRHa Terminal SFX:** muted by default, toggleable anytime (`SFX: OFF / ON`).
 
 ---
 
@@ -57,12 +69,12 @@ git clone https://github.com/Textic/agy-nier.git "$env:USERPROFILE\.gemini\confi
 git clone https://github.com/Textic/agy-nier.git ~/.gemini/config/plugins/nier-automata-yorha
 ```
 
-### Applying the Theme
+### Applying the Theme & Opening Unit A2
 
-1. Open Antigravity and go to **Settings > Appearance > Preset** (or open the **NieR:Automata — YoRHa** plugin page under **Customizations > Plugins** and click **Apply**).
+1. Open Antigravity and go to **Settings > Appearance > Preset** (or open **NieR:Automata — YoRHa** under **Customizations > Plugins** and click **Apply**).
 2. Choose **`NieR:Automata`**, **`NieR:Automata — The Tower`**, or **`NieR:Automata — Bunker`**.
-3. Open **New chat** (Home) or any conversation to see the wallpapers and floating Lunar Tears.
-4. To revert anytime, select **Default** under **Settings > Appearance > Preset**.
+3. Open **Unit A2** from the side pane **`+`** button or the left sidebar to launch the interactive pixel-art companion.
+4. To revert the theme anytime, select **Default** under **Settings > Appearance > Preset**.
 
 ---
 
@@ -72,7 +84,7 @@ Changes to theme JSON or SVG files inside the plugin directory reload automatica
 
 ### Disable Floating Lunar Tears Particles
 
-If you prefer a completely minimal chat without the floating Lunar Tears in the outer margins, open `themes/yorha-dark.json` (and/or `themes/yorha-tower-dark.json`) and remove the `"chatColumn"` entry inside `"wallpapers"`:
+If you prefer a minimal chat without the floating Lunar Tears in the outer margins, open `themes/yorha-dark.json` (and/or `themes/yorha-tower-dark.json`) and remove the `"chatColumn"` entry inside `"wallpapers"`:
 
 ```json
   "wallpapers": {
@@ -111,18 +123,22 @@ To turn them back on later, add `"chatColumn"` back:
 
 ```text
 agy-nier/
-├── plugin.json                    # Antigravity plugin manifest
+├── plugin.json                        # Antigravity plugin manifest
+├── mcp_config.json                    # Unit A2 companion MCP server definition
 ├── README.md
+├── mcp/a2-companion/dist/
+│   ├── server.mjs                     # Pre-bundled standalone Node MCP server
+│   └── app.html                       # Self-contained MCP App (Noir + Chibi sprites & SDK)
 ├── themes/
-│   ├── yorha-dark.json            # NieR:Automata (Trio Home + A2 Chat + Lunar Tears)
-│   ├── yorha-tower-dark.json      # NieR:Automata — The Tower (White Tower + A2 Chat + Lunar Tears)
-│   └── yorha-bunker-dark.json     # NieR:Automata — Bunker (Orbital Bunker + Command Room)
+│   ├── yorha-dark.json                # NieR:Automata (Trio Home + A2 Chat + Lunar Tears)
+│   ├── yorha-tower-dark.json          # NieR:Automata — The Tower (White Tower + A2 Chat + Lunar Tears)
+│   └── yorha-bunker-dark.json         # NieR:Automata — Bunker (Orbital Bunker + Command Room)
 └── assets/
-    ├── logo.svg                   # YoRHa geometric emblem
-    ├── home-trio-dark.jpg         # Restored 16:9 YoRHa Trio Key Art (Home)
-    ├── chat-a2-stencil-dark.svg   # Responsive auto-hiding A2 Stencil Noir (Chat)
-    ├── lunar-tears-dark.svg       # Animated 5-petal Lunar Tears margin particles
-    ├── home-tower-dark.jpg        # The White Tower (Home)
-    ├── home-bunker-dark.jpg       # The Bunker in Orbit (Home)
-    └── chat-bunker-dark.jpg       # Bunker Command Room (Chat)
+    ├── logo.svg                       # YoRHa geometric emblem
+    ├── home-trio-dark.jpg             # Restored 16:9 YoRHa Trio Key Art (Home)
+    ├── chat-a2-stencil-dark.svg       # Responsive auto-hiding A2 Stencil Noir (Chat)
+    ├── lunar-tears-dark.svg           # Animated 5-petal Lunar Tears margin particles
+    ├── home-tower-dark.jpg            # The White Tower (Home)
+    ├── home-bunker-dark.jpg           # The Bunker in Orbit (Home)
+    └── chat-bunker-dark.jpg           # Bunker Command Room (Chat)
 ```
