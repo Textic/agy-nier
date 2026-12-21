@@ -15,13 +15,13 @@
 
 Built on warm Bunker obsidian (`#161513`), brushed charcoal cards (`#23211D`), crisp YoRHa parchment typography (`#DED8C3`, 12.8:1 AAA contrast), and high-contrast syntax highlighting across all 18 Prism tokens.
 
-| Preset Label | Mode | Home Wallpaper | Chat Wallpaper | Chat Margins (`chatColumn`) |
+| Preset Label | Mode | Home Wallpaper | Chat Wallpaper | Chat Margins & Mascot (`chatColumn`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **`NieR:Automata`** | Dark | YoRHa Trio Key Art (`home-trio-dark.jpg`) | Responsive A2 Stencil Noir (`chat-a2-stencil-dark.svg`) | Floating Lunar Tears (`lunar-tears-dark.svg`) |
-| **`NieR:Automata — The Tower`** | Dark | The White Tower (`home-tower-dark.jpg`) | Responsive A2 Stencil Noir (`chat-a2-stencil-dark.svg`) | Floating Lunar Tears (`lunar-tears-dark.svg`) |
+| **`NieR:Automata`** | Dark | YoRHa Trio Key Art (`home-trio-dark.jpg`) | Responsive A2 Stencil Noir (`chat-a2-stencil-dark.svg`) | Floating Lunar Tears + Native Animated Chibi A2 & Pod 042 (`lunar-tears-dark.svg`) |
+| **`NieR:Automata — The Tower`** | Dark | The White Tower (`home-tower-dark.jpg`) | Responsive A2 Stencil Noir (`chat-a2-stencil-dark.svg`) | Floating Lunar Tears + Native Animated Chibi A2 & Pod 042 (`lunar-tears-dark.svg`) |
 | **`NieR:Automata — Bunker`** | Dark | The Bunker in Orbit (`home-bunker-dark.jpg`) | Bunker Command Room (`chat-bunker-dark.jpg`) | *(None)* |
 
-*`chat-a2-stencil-dark.svg` uses native SVG CSS `@media` queries to anchor A2 cleanly in the bottom-right corner without cropping and smoothly fade out (`140ms`) whenever a side panel narrows the conversation pane.*
+*`chat-a2-stencil-dark.svg` uses native SVG CSS `@media` queries to anchor A2 cleanly in the bottom-right corner without cropping and smoothly fade out (`140ms`) whenever a side panel narrows the conversation pane. `lunar-tears-dark.svg` runs 100% natively inside Antigravity (zero external processes or scripts) with floating 5-petal Lunar Tears in the margins and an animated pixel-art **Chibi A2 & Pod 042** patrolling right above your chat input box with Route C dialogue bubbles.*
 
 ---
 
@@ -34,16 +34,6 @@ Open **Unit A2** directly from the **side pane `+` menu** or the **left sidebar*
 * **3 switchable monochrome pixel-art backdrops:** **Lunar Void** (5-petal pixel Lunar Tears), **The Tower**, and **The Bunker**.
 * **Focus Protocol (Pomodoro 25/5 & 50/10):** A2 keeps watch during focus intervals and sits to rest during breaks; preferences and daily/total session counts persist automatically in `${PLUGIN_DATA}/state.json`.
 * **Synthetic YoRHa Terminal SFX:** muted by default, toggleable anytime (`SFX: OFF / ON`).
-
----
-
-## Live Floating Windows Overlay (`Unit A2 Overlay`)
-
-Want **A2 & Pod 042** walking directly above your Antigravity chat input box while you converse — reacting live when the agent thinks, runs tools, hits errors, or finishes (0 extra tokens)?
-
-* **Launch in 1 click:** Click **`OVERLAY`** in the `Unit A2` panel header, or double-click `overlay/Launch-UnitA2.vbs` inside the plugin folder (auto-compiles once using Windows' built-in C# compiler — zero external runtimes or binaries in git).
-* **Live Antigravity hook telemetry (`hooks.json`):** Passively records lifecycle events (`SessionStart`, `PreInvocation`, `PreToolUse`, `PostToolUse`, `Stop`) to `%LOCALAPPDATA%\agy-nier\agent_state.json` without blocking tool calls or injecting any tokens.
-* **Per-pixel click-through & controls:** Click A2 to **Slash**, drag to adjust her perch, or **right-click** A2 / the YoRHa system tray icon to switch **`CHIBI` / `YORHA`**, perch (**Sobre el chat / Borde superior / Barra de tareas / Posición libre**), scale (`0.85x / 1.0x / 1.25x`), dialogue bubbles, or global always-on-top mode.
 
 ---
 
@@ -92,9 +82,9 @@ git clone https://github.com/Textic/agy-nier.git ~/.gemini/config/plugins/nier-a
 
 Changes to theme JSON or SVG files inside the plugin directory reload automatically in Antigravity — no restart required.
 
-### Disable Floating Lunar Tears Particles
+### Disable Floating Lunar Tears & Chat Mascot
 
-If you prefer a minimal chat without the floating Lunar Tears in the outer margins, open `themes/yorha-dark.json` (and/or `themes/yorha-tower-dark.json`) and remove the `"chatColumn"` entry inside `"wallpapers"`:
+If you prefer a minimal chat without the floating Lunar Tears and animated Chibi A2 above the composer, open `themes/yorha-dark.json` (and/or `themes/yorha-tower-dark.json`) and remove the `"chatColumn"` entry inside `"wallpapers"`:
 
 ```json
   "wallpapers": {
@@ -135,27 +125,19 @@ To turn them back on later, add `"chatColumn"` back:
 agy-nier/
 ├── plugin.json                        # Antigravity plugin manifest
 ├── mcp_config.json                    # Unit A2 companion MCP server definition
-├── hooks.json                         # Zero-token live lifecycle telemetry hooks
 ├── README.md
-├── hooks/
-│   └── a2_hook.mjs                    # Fast state writer for the live overlay
-├── overlay/
-│   ├── UnitA2Overlay.cs               # Native Windows per-pixel alpha C# overlay source
-│   ├── BuildAndRun.ps1                # Auto-compiler & launcher (built-in Windows csc.exe)
-│   ├── Launch-UnitA2.vbs              # Silent 1-click Windows launcher
-│   └── sprites_pack.json              # Pixel-art sprites (Chibi, YoRHa, Pod 042)
 ├── mcp/a2-companion/dist/
 │   ├── server.mjs                     # Pre-bundled standalone Node MCP server
 │   └── app.html                       # Self-contained MCP App (YoRHa + Chibi sprites & SDK)
 ├── themes/
-│   ├── yorha-dark.json                # NieR:Automata (Trio Home + A2 Chat + Lunar Tears)
-│   ├── yorha-tower-dark.json          # NieR:Automata — The Tower (White Tower + A2 Chat + Lunar Tears)
+│   ├── yorha-dark.json                # NieR:Automata (Trio Home + A2 Chat + Lunar Tears & Chibi A2)
+│   ├── yorha-tower-dark.json          # NieR:Automata — The Tower (White Tower + A2 Chat + Lunar Tears & Chibi A2)
 │   └── yorha-bunker-dark.json         # NieR:Automata — Bunker (Orbital Bunker + Command Room)
 └── assets/
     ├── logo.svg                       # YoRHa geometric emblem
     ├── home-trio-dark.jpg             # Restored 16:9 YoRHa Trio Key Art (Home)
     ├── chat-a2-stencil-dark.svg       # Responsive auto-hiding A2 Stencil Noir (Chat)
-    ├── lunar-tears-dark.svg           # Animated 5-petal Lunar Tears margin particles
+    ├── lunar-tears-dark.svg           # Animated 5-petal Lunar Tears + Native Chibi A2 & Pod 042 mascot
     ├── home-tower-dark.jpg            # The White Tower (Home)
     ├── home-bunker-dark.jpg           # The Bunker in Orbit (Home)
     └── chat-bunker-dark.jpg           # Bunker Command Room (Chat)

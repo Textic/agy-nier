@@ -58,7 +58,7 @@
     "chatColumn": {
       "src": "assets/lunar-tears-dark.svg",
       "rendering": "auto",
-      "opacity": 0.85
+      "opacity": 0.94
     }
   }
 }
