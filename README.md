@@ -25,7 +25,7 @@ Built on warm Bunker obsidian (`#161513`), brushed charcoal cards (`#23211D`), c
 
 ---
 
-## Interactive MCP App: NieR Companion (`v3.2.0`)
+## Interactive MCP App: NieR Companion (`v3.3.0`)
 
 Open **NieR** directly from the **side pane `+` menu** or the **left sidebar** (requires Node.js 20+; zero `npm install` needed — both server and UI are pre-bundled).
 
