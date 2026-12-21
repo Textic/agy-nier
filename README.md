@@ -33,6 +33,7 @@ Open **Unit A2** directly from the **side pane `+` menu** or the **left sidebar*
 * **Pod 042 companion & canonical Route C dialogue:** Two-beat back-and-forth exchanges grounded in *NieR* lore (Pearl Harbor Descent, 2B, Pascal, Emil's Lunar Tears, N2's Tower, destroyed Bunker feed, and Ending E), with click-to-advance and ambient banter.
 * **3 switchable monochrome pixel-art backdrops:** **Lunar Void** (5-petal pixel Lunar Tears), **The Tower**, and **The Bunker**.
 * **Focus Protocol (Pomodoro 25/5 & 50/10):** A2 keeps watch during focus intervals and sits to rest during breaks; preferences and daily/total session counts persist automatically in `${PLUGIN_DATA}/state.json`.
+* **Live Chat Mascot Toggle (`CHAT A2: ON / OFF`):** One-click header button (0 tokens) to show or hide the animated Chibi A2 & Pod 042 walking above your chat input while keeping the floating Lunar Tears active.
 * **Synthetic YoRHa Terminal SFX:** muted by default, toggleable anytime (`SFX: OFF / ON`).
 
 ---

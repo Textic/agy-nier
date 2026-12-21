@@ -25,6 +25,7 @@
       }
 
       /* ===== Native Animated Chibi A2 + Pod 042 (72s Route C Choreography) ===== */
+      /*A2_TOGGLE_START*/#a2-chat-stage{display:inline}/*A2_TOGGLE_END*/
       .px {
         image-rendering: pixelated;
         image-rendering: crisp-edges;
@@ -357,6 +358,7 @@
   </svg>
 
   <!-- Native Animated Unit A2 (Chibi) + Pod 042 — anchored directly along the top edge of the chat composer -->
+  <g id="a2-chat-stage">
   <svg x="0" y="100%" width="100%" height="1" overflow="visible">
     <svg x="0" y="-266" width="100%" height="156" viewBox="0 0 880 156" preserveAspectRatio="xMidYMax meet">
       <g class="a2-pos">
@@ -491,4 +493,5 @@
       </g>
     </svg>
   </svg>
+  </g>
 </svg>
