@@ -25,7 +25,7 @@ Built on warm Bunker obsidian (`#161513`), brushed charcoal cards (`#23211D`), c
 
 ---
 
-## Interactive MCP App: NieR Companion (`v3.1.0`)
+## Interactive MCP App: NieR Companion (`v3.2.0`)
 
 Open **NieR** directly from the **side pane `+` menu** or the **left sidebar** (requires Node.js 20+; zero `npm install` needed — both server and UI are pre-bundled).
 
@@ -38,7 +38,7 @@ Open **NieR** directly from the **side pane `+` menu** or the **left sidebar** (
 | **`KAINÉ`** | **Grimoire Weiss** *(animated open/closed)* | `REPLICANT` · `YORHA` | `YORHA` & `CHIBI` |
 | **`DEVOLA & POPOLA`** | **Popola** *(walks, sits & casts beside Devola)* | `AUTOMATA` · `REPLICANT` | `YORHA` & `CHIBI` |
 
-* **Full-body YoRHa walks & authentic NieR palettes:** All 12 **`YORHA`** (tall stylized) outfits feature full-body 4-frame hip/thigh/arm walk cycles, while all 12 **`CHIBI`** outfits feature hair-locked 4-frame walks — preserving authentic muted *NieR* accents (Kainé's pale celeste slip dress & spiked twin blades, Devola & Popola's distinct crimson/auburn hairstyles & Automata/Replicant outfits, and A2's short-hair bare-midriff Self-Destruct attire).
+* **Full-body YoRHa walks, authentic NieR palettes & canonical A2 B-Mode:** All 12 **`YORHA`** (tall stylized) outfits feature full-body 4-frame hip/thigh/arm walk cycles, while all 12 **`CHIBI`** outfits feature hair-locked 4-frame walks — preserving authentic muted *NieR* accents (warm pale android skin across A2 & 2B, Kainé's pale celeste slip dress & spiked twin blades, Devola & Popola's distinct crimson/auburn hairstyles & cool blue-gray Replicant eyes, and A2-exclusive **Berserk (`B-MODE`)**).
 * **Live Chat Mascot Sync (`CHAT: ON / OFF`):** Choosing any unit, outfit, or model (`YORHA` / `CHIBI`) inside **NieR** instantly hot-swaps the animated mascot patrolling right above your Antigravity chat composer (0 extra tokens, 100% native SVG, no restart needed).
 * **Canonical *NieR:Automata* & *NieR Replicant* banter:** Two-beat exchanges tailored to each unit, outfit, and backdrop (click the dialogue bar to advance).
 * **3 monochrome pixel-art backdrops:** **Lunar Void**, **The Tower**, and **The Bunker**.
