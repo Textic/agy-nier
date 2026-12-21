@@ -25,15 +25,15 @@ Built on warm Bunker obsidian (`#161513`), brushed charcoal cards (`#23211D`), c
 
 ---
 
-## Interactive MCP App: Unit A2 // Pod 042
+## Interactive MCP App: NieR Companion
 
-Open **Unit A2** directly from the **side pane `+` menu** or the **left sidebar** (requires Node.js 20+; zero `npm install` needed — both server and UI are pre-bundled).
+Open **NieR** directly from the **side pane `+` menu** or the **left sidebar** (requires Node.js 20+; zero `npm install` needed — both server and UI are pre-bundled).
 
 * **Two switchable pixel-art models:** **`YORHA`** (stylized monochrome A2) and **`CHIBI`** (compact ultra-chibi A2 with hair-locked flyaways), both with smooth head-anchored **4-frame walk cycles**, idle, seated rest, sword slash, and crimson **Berserk (`B-MODE`)** aura.
 * **Pod 042 companion & canonical Route C dialogue:** Two-beat back-and-forth exchanges grounded in *NieR* lore (Pearl Harbor Descent, 2B, Pascal, Emil's Lunar Tears, N2's Tower, destroyed Bunker feed, and Ending E), with click-to-advance and ambient banter.
 * **3 switchable monochrome pixel-art backdrops:** **Lunar Void** (5-petal pixel Lunar Tears), **The Tower**, and **The Bunker**.
 * **Focus Protocol (Pomodoro 25/5 & 50/10):** A2 keeps watch during focus intervals and sits to rest during breaks; preferences and daily/total session counts persist automatically in `${PLUGIN_DATA}/state.json`.
-* **Live Chat Mascot Toggle (`CHAT A2: ON / OFF`):** One-click header button (0 tokens) to show or hide the animated Chibi A2 & Pod 042 walking above your chat input while keeping the floating Lunar Tears active.
+* **Live Chat Mascot Toggle (`CHAT: ON / OFF`):** One-click header button (0 tokens) to show or hide the animated mascot walking above your chat input while keeping the floating Lunar Tears active.
 * **Synthetic YoRHa Terminal SFX:** muted by default, toggleable anytime (`SFX: OFF / ON`).
 
 ---
@@ -74,7 +74,7 @@ git clone https://github.com/Textic/agy-nier.git ~/.gemini/config/plugins/nier-a
 
 1. Open Antigravity and go to **Settings > Appearance > Preset** (or open **NieR:Automata — YoRHa** under **Customizations > Plugins** and click **Apply**).
 2. Choose **`NieR:Automata`**, **`NieR:Automata — The Tower`**, or **`NieR:Automata — Bunker`**.
-3. Open **Unit A2** from the side pane **`+`** button or the left sidebar to launch the interactive pixel-art companion.
+3. Open **NieR** from the side pane **`+`** button or the left sidebar to launch the interactive pixel-art companion.
 4. To revert the theme anytime, select **Default** under **Settings > Appearance > Preset**.
 
 ---
