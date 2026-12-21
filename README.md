@@ -6,7 +6,7 @@
 
 <p align="center">
   <em>Glory to Mankind.</em><br/>
-  Dark monochrome UI themes, custom noir wallpapers, floating 5-petal Lunar Tears particles, and an interactive pixel-art <strong>NieR Companion</strong> MCP App (<strong>A2</strong>, <strong>2B</strong>, <strong>Kainé + Grimoire Weiss</strong>, and <strong>Devola &amp; Popola</strong>) for Google Antigravity.
+  Dark monochrome UI themes with native animated SVG wallpapers, live-synced YoRHa HUD &amp; composer aura, floating 5-petal Lunar Tears, and an interactive pixel-art <strong>NieR Companion</strong> MCP App (<strong>A2</strong>, <strong>2B</strong>, <strong>Kainé + Grimoire Weiss</strong>, and <strong>Devola &amp; Popola</strong>) for Google Antigravity.
 </p>
 
 ---
@@ -15,17 +15,17 @@
 
 Built on warm Bunker obsidian (`#161513`), brushed charcoal cards (`#23211D`), crisp YoRHa parchment typography (`#DED8C3`, 12.8:1 AAA contrast), and high-contrast syntax highlighting across all 18 Prism tokens.
 
-| Preset Label | Mode | Home Wallpaper | Chat Wallpaper | Chat Margins & Mascot (`chatColumn`) |
+| Preset Label | Mode | Animated Home Wallpaper | Chat Wallpaper | Chat Margins, HUD & Mascot (`chatColumn`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **`NieR:Automata`** | Dark | YoRHa Trio Key Art (`home-trio-dark.jpg`) | Responsive A2 Stencil Noir (`chat-a2-stencil-dark.svg`) | Floating Lunar Tears + Live-Synced Animated NieR Chat Mascot (`lunar-tears-dark.svg`) |
-| **`NieR:Automata — The Tower`** | Dark | The White Tower (`home-tower-dark.jpg`) | Responsive A2 Stencil Noir (`chat-a2-stencil-dark.svg`) | Floating Lunar Tears + Live-Synced Animated NieR Chat Mascot (`lunar-tears-dark.svg`) |
-| **`NieR:Automata — Bunker`** | Dark | The Bunker in Orbit (`home-bunker-dark.jpg`) | Bunker Command Room (`chat-bunker-dark.jpg`) | *(None)* |
+| **`NieR:Automata`** | Dark | Animated YoRHa Trio (`home-trio-dark.svg`) | Responsive A2 Stencil Noir + Tactical Arcs (`chat-a2-stencil-dark.svg`) | Live-Synced Top-Right YoRHa HUD Emblem + Breathing Composer Aura + Floating Lunar Tears + Animated NieR Chat Mascot (`lunar-tears-dark.svg`) |
+| **`NieR:Automata — The Tower`** | Dark | Animated White Tower (`home-tower-dark.svg`) | Responsive A2 Stencil Noir + Tactical Arcs (`chat-a2-stencil-dark.svg`) | Live-Synced Top-Right YoRHa HUD Emblem + Breathing Composer Aura + Floating Lunar Tears + Animated NieR Chat Mascot (`lunar-tears-dark.svg`) |
+| **`NieR:Automata — Bunker`** | Dark | Animated Orbital Bunker (`home-bunker-dark.svg`) | Bunker Command Room (`chat-bunker-dark.jpg`) | *(None)* |
 
-*`chat-a2-stencil-dark.svg` uses native SVG CSS `@media` queries to anchor A2 cleanly in the bottom-right corner without cropping and smoothly fade out (`140ms`) whenever a side panel narrows the conversation pane. `lunar-tears-dark.svg` runs 100% natively inside Antigravity (zero external processes or scripts) with floating 5-petal Lunar Tears in the margins and your active **NieR** character + companion patrolling right above your chat input box with canonical side-mounted dialogue bubbles.*
+*All three Home wallpapers (`home-trio-dark.svg`, `home-tower-dark.svg`, `home-bunker-dark.svg`) pair 1080p key art with native CSS SVG animations (viewport-pinned top-left YoRHa HUD badge, floating Lunar Tears & rising glass diamonds, White Tower light streaks, and orbiting Bunker beacons — all `< 512 KiB`, zero external scripts). `chat-a2-stencil-dark.svg` adds subtle pulsing YoRHa orbital arcs and corner geometry behind A2, who stays cleanly anchored in the bottom-right corner and smoothly fades out (`140ms`) whenever a side panel narrows the conversation pane. `lunar-tears-dark.svg` renders 100% natively inside Antigravity with a live-synced top-right YoRHa reticle HUD (`UNIT // A2`, `2B`, `KAINÉ`, `TWINS`), a soft breathing parchment glow + multi-depth rising diamonds behind the composer, floating 5-petal Lunar Tears in the margins, and your active **NieR** character + companion patrolling right above your chat input box.*
 
 ---
 
-## Interactive MCP App: NieR Companion (`v3.3.0`)
+## Interactive MCP App: NieR Companion (`v3.4.0`)
 
 Open **NieR** directly from the **side pane `+` menu** or the **left sidebar** (requires Node.js 20+; zero `npm install` needed — both server and UI are pre-bundled).
 
@@ -99,7 +99,7 @@ If you prefer a minimal chat without the floating Lunar Tears and animated Chibi
 ```json
   "wallpapers": {
     "home": {
-      "src": "assets/home-trio-dark.jpg",
+      "src": "assets/home-trio-dark.svg",
       "rendering": "auto",
       "opacity": 1
     },
@@ -146,10 +146,13 @@ agy-nier/
 │   └── yorha-bunker-dark.json         # NieR:Automata — Bunker (Orbital Bunker + Command Room)
 └── assets/
     ├── logo.svg                       # YoRHa geometric emblem
-    ├── home-trio-dark.jpg             # Restored 16:9 YoRHa Trio Key Art (Home)
-    ├── chat-a2-stencil-dark.svg       # Responsive auto-hiding A2 Stencil Noir (Chat)
-    ├── lunar-tears-dark.svg           # Animated 5-petal Lunar Tears + Native Chibi A2 & Pod 042 mascot
-    ├── home-tower-dark.jpg            # The White Tower (Home)
-    ├── home-bunker-dark.jpg           # The Bunker in Orbit (Home)
+    ├── home-trio-dark.svg             # Animated YoRHa Trio Home SVG (HUD + Lunar Tears + glints)
+    ├── home-trio-dark.jpg             # Static 16:9 YoRHa Trio Key Art source
+    ├── chat-a2-stencil-dark.svg       # Responsive auto-hiding A2 Stencil Noir + YoRHa tactical arcs (Chat)
+    ├── lunar-tears-dark.svg           # Live-synced YoRHa HUD + composer aura + Lunar Tears + active mascot
+    ├── home-tower-dark.svg            # Animated White Tower Home SVG (HUD + light streaks + glints)
+    ├── home-tower-dark.jpg            # Static White Tower source
+    ├── home-bunker-dark.svg           # Animated Orbital Bunker Home SVG (HUD + orbital beacons)
+    ├── home-bunker-dark.jpg           # Static Orbital Bunker source
     └── chat-bunker-dark.jpg           # Bunker Command Room (Chat)
 ```

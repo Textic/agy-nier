@@ -46,7 +46,7 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-tower-dark.jpg",
+      "src": "assets/home-tower-dark.svg",
       "rendering": "auto",
       "opacity": 1
     },

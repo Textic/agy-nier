@@ -46,7 +46,7 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/home-bunker-dark.jpg",
+      "src": "assets/home-bunker-dark.svg",
       "rendering": "auto",
       "opacity": 1
     },

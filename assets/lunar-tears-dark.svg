@@ -17,6 +17,26 @@
       .lt-flower { animation: ltRiseLeft var(--dur, 24s) ease-in-out var(--del, 0s) infinite; transform-box: fill-box; transform-origin: center; }
       .lt-dust   { animation: ltDustRise var(--dur, 16s) linear var(--del, 0s) infinite; }
 
+      /* Top-right YoRHa HUD Emblem + Bottom Composer Aura and Multi-Depth Motes */
+      @keyframes hudOrbit     { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes hudOrbitRev  { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes hudStarBlink { 0%, 15%, 85%, 100% { opacity: 0.14; transform: scale(0.75); } 50% { opacity: 0.94; transform: scale(1.08); } }
+      @keyframes auraBreathe  { 0%, 100% { opacity: 0.62; } 50% { opacity: 1; } }
+      @keyframes moteFar      { 0% { transform: translateY(36px); opacity: 0; } 14% { opacity: 0.65; } 80% { opacity: 0.34; } 100% { transform: translateY(-235px); opacity: 0; } }
+      @keyframes moteTall     { 0% { transform: translateY(32px); opacity: 0; } 16% { opacity: 0.62; } 78% { opacity: 0.32; } 100% { transform: translateY(-185px); opacity: 0; } }
+      @keyframes moteMid      { 0% { transform: translateY(28px); opacity: 0; } 18% { opacity: 0.56; } 76% { opacity: 0.28; } 100% { transform: translateY(-135px); opacity: 0; } }
+      @keyframes moteLow      { 0% { transform: translateY(24px); opacity: 0; } 22% { opacity: 0.50; } 74% { opacity: 0.24; } 100% { transform: translateY(-88px); opacity: 0; } }
+      .hud-orbit-slow { animation: hudOrbit 26s linear infinite; transform-origin: 30px 31px; }
+      .hud-orbit-fast { animation: hudOrbitRev 14s linear infinite; transform-origin: 30px 31px; }
+      .hud-orbit-tilt { animation: hudOrbit 34s linear infinite; transform-origin: 30px 31px; }
+      .hud-star       { animation: hudStarBlink 4.8s ease-in-out infinite; transform-origin: 204px 31px; }
+      .hud-dot        { animation: hudStarBlink 4.8s ease-in-out -1.6s infinite; transform-origin: 214px 23px; }
+      .comp-aura      { animation: auraBreathe 7.5s ease-in-out infinite; }
+      .m-far          { animation: moteFar 15s linear infinite; }
+      .m-tall         { animation: moteTall 12.5s linear infinite; }
+      .m-mid          { animation: moteMid 10s linear infinite; }
+      .m-low          { animation: moteLow 7.8s ease-in-out infinite; }
+
       /*A2_TOGGLE_START*/#a2-chat-stage{display:inline}/*A2_TOGGLE_END*/
       .px { image-rendering: pixelated; image-rendering: crisp-edges; }
 
@@ -116,7 +136,7 @@
       .bbl-txt { font-family: Consolas, ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.8px; fill: #DED8C3; }
 
       @media (prefers-reduced-motion: reduce) {
-        .lt-flower, .lt-dust { animation: none; opacity: 0.36; }
+        .lt-flower, .lt-dust, .hud-orbit-slow, .hud-orbit-fast, .hud-orbit-tilt, .hud-star, .hud-dot, .comp-aura, .m-far, .m-tall, .m-mid, .m-low { animation: none; opacity: 0.36; }
         .a2-pos { animation: none; transform: translate(160px, 152px); }
         .a2-flip { animation: none; transform: scaleX(1); }
         .st-walk, .st-idle, .st-slash { animation: none; opacity: 0; }
@@ -132,6 +152,16 @@
       <stop offset="55%" stop-color="#DED8C3" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#DED8C3" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="compAuraGrad" cx="50%" cy="100%" r="58%" fx="50%" fy="98%">
+      <stop offset="0%" stop-color="#DED8C3" stop-opacity="0.11"/>
+      <stop offset="48%" stop-color="#9CC2C7" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#161513" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moteGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#DED8C3" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#9CC2C7" stop-opacity="0.12"/>
+    </linearGradient>
     <linearGradient id="ltPetal" x1="0%" y1="100%" x2="0%" y2="0%">
       <stop offset="0%" stop-color="#7B7870" stop-opacity="0.70"/>
       <stop offset="22%" stop-color="#CCCAC2" stop-opacity="0.90"/>
@@ -189,6 +219,50 @@
       <circle cx="22" cy="0" r="1.0" fill="#EFECE2" class="lt-dust" style="--dur:20s;--del:-12s;--p-op:0.30"/>
       <circle cx="34" cy="0" r="1.2" fill="#EFECE2" class="lt-dust" style="--dur:23s;--del:-19s;--p-op:0.34"/>
       <circle cx="16" cy="0" r="0.9" fill="#EFECE2" class="lt-dust" style="--dur:18s;--del:-9s;--p-op:0.26"/>
+    </svg>
+  </svg>
+
+  <!-- Top-Right Live-Synced Animated YoRHa HUD Emblem (updates with active NieR character and outfit!) -->
+  <svg x="100%" y="0" width="232" height="76" overflow="visible">
+    <svg x="-238" y="10" width="226" height="62" viewBox="0 0 226 62">
+      <circle cx="30" cy="31" r="22" fill="none" stroke="#DED8C3" stroke-opacity="0.13" stroke-width="0.8"/>
+      <circle cx="30" cy="31" r="17" fill="none" stroke="#DED8C3" stroke-opacity="0.28" stroke-width="0.9" stroke-dasharray="3 3"/>
+      <circle cx="30" cy="31" r="10" fill="none" stroke="#DED8C3" stroke-opacity="0.36" stroke-width="0.9"/>
+      <ellipse class="hud-orbit-tilt" cx="30" cy="31" rx="24" ry="8" fill="none" stroke="#9CC2C7" stroke-opacity="0.18" stroke-width="0.75"/>
+      <circle cx="30" cy="31" r="2.4" fill="#DED8C3" fill-opacity="0.86"/>
+      <g class="hud-orbit-fast">
+        <circle cx="30" cy="21" r="1.5" fill="#9CC2C7" fill-opacity="0.92"/>
+        <circle cx="30" cy="41" r="1.5" fill="#9CC2C7" fill-opacity="0.92"/>
+      </g>
+      <g class="hud-orbit-slow">
+        <circle cx="30" cy="14" r="1.7" fill="#DED8C3"/>
+        <circle cx="47" cy="31" r="1.7" fill="#DED8C3"/>
+        <circle cx="30" cy="48" r="1.7" fill="#DED8C3"/>
+        <circle cx="13" cy="31" r="1.7" fill="#DED8C3"/>
+      </g>
+      <text x="62" y="28" fill="#EFECE0" fill-opacity="0.68" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4">UNIT // A2</text>
+      <text x="62" y="40" fill="#DED8C3" fill-opacity="0.44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" letter-spacing="0.9">POD 042 · ORIGINAL</text>
+      <g class="hud-star">
+        <path d="M204,22 Q204,31 213,31 Q204,31 204,40 Q204,31 195,31 Q204,31 204,22 Z" fill="#EFECE0" fill-opacity="0.86"/>
+      </g>
+      <circle class="hud-dot" cx="214" cy="23" r="1.2" fill="#DED8C3"/>
+    </svg>
+  </svg>
+
+  <!-- Soft Breathing Warm Parchment Composer Aura + Multi-Depth Rising Ivory Diamonds -->
+  <svg x="0" y="100%" width="100%" height="1" overflow="visible">
+    <svg x="0" y="-265" width="100%" height="265" viewBox="0 0 900 265" preserveAspectRatio="xMidYMax meet">
+      <ellipse class="comp-aura" cx="450" cy="245" rx="430" ry="118" fill="url(#compAuraGrad)"/>
+      <g class="m-far"  style="animation-duration:15.4s;animation-delay:-2.1s"><polygon points="122,222 126,215 130,222 126,229" fill="#DED8C3" fill-opacity="0.44"/></g>
+      <g class="m-mid"  style="animation-duration:10.3s;animation-delay:-6.8s"><polygon points="214,214 219,205 224,214 219,223" fill="url(#moteGlass)" stroke="#EFECE0" stroke-width="0.85" stroke-opacity="0.62"/></g>
+      <g class="m-low"  style="animation-duration:8.1s;animation-delay:-1.2s"><polygon points="282,226 285.5,220 289,226 285.5,232" fill="none" stroke="#DED8C3" stroke-width="0.8" stroke-opacity="0.54"/></g>
+      <g class="m-tall" style="animation-duration:12.9s;animation-delay:-9.4s"><polygon points="366,218 369.5,212 373,218 369.5,224" fill="#9CC2C7" fill-opacity="0.42"/></g>
+      <g class="m-far"  style="animation-duration:16.2s;animation-delay:-4.7s"><polygon points="418,212 423,203 428,212 423,221" fill="url(#moteGlass)" stroke="#DED8C3" stroke-width="0.9" stroke-opacity="0.64"/></g>
+      <g class="m-low"  style="animation-duration:7.6s;animation-delay:-5.3s"><polygon points="494,224 497,219 500,224 497,229" fill="#F2EFE4" fill-opacity="0.46"/></g>
+      <g class="m-tall" style="animation-duration:13.4s;animation-delay:-0.9s"><polygon points="552,216 556,209 560,216 556,223" fill="none" stroke="#9CC2C7" stroke-width="0.85" stroke-opacity="0.55"/></g>
+      <g class="m-mid"  style="animation-duration:9.7s;animation-delay:-7.4s"><polygon points="626,222 630,215 634,222 630,229" fill="#DED8C3" fill-opacity="0.42"/></g>
+      <g class="m-far"  style="animation-duration:14.8s;animation-delay:-11.6s"><polygon points="694,215 699,206 704,215 699,224" fill="url(#moteGlass)" stroke="#EFECE0" stroke-width="0.9" stroke-opacity="0.60"/></g>
+      <g class="m-mid"  style="animation-duration:11.1s;animation-delay:-8.2s"><polygon points="784,218 788,211 792,218 788,225" fill="none" stroke="#DED8C3" stroke-width="0.85" stroke-opacity="0.56"/></g>
     </svg>
   </svg>
 

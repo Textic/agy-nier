@@ -1,8 +1,8 @@
 {
   "name": "nier-automata-yorha",
   "displayName": "NieR:Automata — YoRHa",
-  "description": "Dark monochrome NieR:Automata YoRHa UI themes (YoRHa Trio, responsive auto-hiding A2 stencil chat, floating 5-petal Lunar Tears + live-synced animated chat mascot, White Tower, Bunker) plus the interactive pixel-art NieR MCP App companion featuring A2, 2B, Kainé + Grimoire Weiss, and Devola & Popola with dynamic per-character outfits, YoRHa/Chibi models, and Pomodoro focus protocol.",
-  "version": "3.3.0",
+  "description": "Dark monochrome NieR:Automata YoRHa UI themes with native animated SVG Home wallpapers (YoRHa Trio, White Tower, Orbital Bunker), responsive auto-hiding A2 stencil chat with subtle tactical arcs, floating 5-petal Lunar Tears + live-synced YoRHa HUD emblem, breathing composer aura, and animated chat mascot — plus the interactive pixel-art NieR MCP App companion (A2, 2B, Kainé + Grimoire Weiss, Devola & Popola) with dynamic outfits, YoRHa/Chibi models, and Pomodoro focus protocol.",
+  "version": "3.4.0",
   "author": "Textic",
   "homepage": "https://github.com/Textic/agy-nier",
   "repository": "https://github.com/Textic/agy-nier",
