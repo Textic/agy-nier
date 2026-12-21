@@ -100,12 +100,12 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
           <ellipse cx="0" cy="1" rx="17" ry="3" fill="#000000" fill-opacity="0.44"/>
           <g class="a2-flip">
             <g transform="scale(${l})">
-              <g class="st-walk">
+              <g class="st-walk"><g class="st-walk-bob">
                 ${Fe(t[`${u}_walk_1`],"f-w1")}
                 ${Fe(t[`${u}_walk_2`],"f-w2")}
                 ${Fe(t[`${u}_walk_3`],"f-w3")}
                 ${Fe(t[`${u}_walk_4`],"f-w4")}
-              </g>
+              </g></g>
               <g class="st-idle"><g class="a2-breath">${Fe(t[`${u}_idle`],"f-idle")}</g></g>
               <g class="st-slash" transform="translate(5, 0)">${Fe(t[`${u}_slash`],"f-slash")}</g>
               <g class="st-sit"><g class="a2-breath">${Fe(t[`${u}_sit`],"f-sit")}</g></g>
@@ -217,6 +217,7 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
       @keyframes idleBreath { 0%, 55%, 100% { transform: translateY(0px); } 70%, 88% { transform: translateY(-1px); } }
 
       .st-walk  { animation: stateWalk  72s steps(1, end) infinite; }
+      .st-walk-bob { animation: walkBob 0.56s steps(1, end) infinite; }
       .st-idle  { animation: stateIdle  72s steps(1, end) infinite; }
       .st-slash { animation: stateSlash 72s steps(1, end) infinite; }
       .st-sit   { animation: stateSit   72s steps(1, end) infinite; }
@@ -340,12 +341,12 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
 ${h}
         <g class="a2-flip">
           <g transform="scale(${l})">
-            <g class="st-walk">
+            <g class="st-walk"><g class="st-walk-bob">
               ${Fe(t[`${s}_walk_1`],"f-w1")}
               ${Fe(t[`${s}_walk_2`],"f-w2")}
               ${Fe(t[`${s}_walk_3`],"f-w3")}
               ${Fe(t[`${s}_walk_4`],"f-w4")}
-            </g>
+            </g></g>
             <g class="st-idle"><g class="a2-breath">${Fe(t[`${s}_idle`],"f-idle")}</g></g>
             <g class="st-slash" transform="translate(6, 0)">${Fe(t[`${s}_slash`],"f-slash")}</g>
             <g class="st-sit"><g class="a2-breath">${Fe(t[`${s}_sit`],"f-sit")}</g></g>
