@@ -37,6 +37,16 @@ Open **Unit A2** directly from the **side pane `+` menu** or the **left sidebar*
 
 ---
 
+## Live Floating Windows Overlay (`Unit A2 Overlay`)
+
+Want **A2 & Pod 042** walking directly above your Antigravity chat input box while you converse — reacting live when the agent thinks, runs tools, hits errors, or finishes (0 extra tokens)?
+
+* **Launch in 1 click:** Click **`OVERLAY`** in the `Unit A2` panel header, or double-click `overlay/Launch-UnitA2.vbs` inside the plugin folder (auto-compiles once using Windows' built-in C# compiler — zero external runtimes or binaries in git).
+* **Live Antigravity hook telemetry (`hooks.json`):** Passively records lifecycle events (`SessionStart`, `PreInvocation`, `PreToolUse`, `PostToolUse`, `Stop`) to `%LOCALAPPDATA%\agy-nier\agent_state.json` without blocking tool calls or injecting any tokens.
+* **Per-pixel click-through & controls:** Click A2 to **Slash**, drag to adjust her perch, or **right-click** A2 / the YoRHa system tray icon to switch **`CHIBI` / `YORHA`**, perch (**Sobre el chat / Borde superior / Barra de tareas / Posición libre**), scale (`0.85x / 1.0x / 1.25x`), dialogue bubbles, or global always-on-top mode.
+
+---
+
 ## Visual Previews
 
 ### `NieR:Automata` (Main Preset)
@@ -125,7 +135,15 @@ To turn them back on later, add `"chatColumn"` back:
 agy-nier/
 ├── plugin.json                        # Antigravity plugin manifest
 ├── mcp_config.json                    # Unit A2 companion MCP server definition
+├── hooks.json                         # Zero-token live lifecycle telemetry hooks
 ├── README.md
+├── hooks/
+│   └── a2_hook.mjs                    # Fast state writer for the live overlay
+├── overlay/
+│   ├── UnitA2Overlay.cs               # Native Windows per-pixel alpha C# overlay source
+│   ├── BuildAndRun.ps1                # Auto-compiler & launcher (built-in Windows csc.exe)
+│   ├── Launch-UnitA2.vbs              # Silent 1-click Windows launcher
+│   └── sprites_pack.json              # Pixel-art sprites (Chibi, YoRHa, Pod 042)
 ├── mcp/a2-companion/dist/
 │   ├── server.mjs                     # Pre-bundled standalone Node MCP server
 │   └── app.html                       # Self-contained MCP App (YoRHa + Chibi sprites & SDK)
