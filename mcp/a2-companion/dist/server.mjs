@@ -127,9 +127,11 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
       .w-open     { animation: weissFlipOpen 5.4s steps(1, end) infinite; }
     `,T=`        <!-- Grimoire Weiss hovering beside Kain\xE9 -->
         <g class="comp-track">
-          <g class="comp-bob" transform="scale(0.76)">
-            ${Fe(t.weiss_closed,"w-closed")}
-            ${Fe(t.weiss_open,"w-open")}
+          <g class="a2-flip">
+            <g class="comp-bob" transform="scale(0.76)">
+              ${Fe(t.weiss_closed,"w-closed")}
+              ${Fe(t.weiss_open,"w-open")}
+            </g>
           </g>
         </g>`):(j=`
       @keyframes compTrack {
@@ -145,9 +147,11 @@ Set the \`cycles\` parameter to \`"ref"\` to resolve cyclical schemas with defs.
       .pod-visor  { animation: podVisor 3.2s steps(1, end) infinite; }
     `,T=`        <!-- Pod 042 hovering behind YoRHa unit -->
         <g class="comp-track">
-          <g class="comp-bob" transform="scale(0.68)">
-            ${Fe(t.pod042,"f-pod")}
-            <rect class="pod-visor" x="1" y="-29" width="5" height="2" fill="#9CC2C7"/>
+          <g class="a2-flip">
+            <g class="comp-bob" transform="scale(0.68)">
+              ${Fe(t.pod042,"f-pod")}
+              <rect class="pod-visor" x="1" y="-29" width="5" height="2" fill="#9CC2C7"/>
+            </g>
           </g>
         </g>`);let V=c?-74:-64,ye=[nr("b0a","right",38,-34,f[0][0],f[0][1]),nr("b0b","right",38,-34,f[1][0],f[1][1]),nr("b1","left",V,-38,f[2][0],f[2][1]),nr("b2","left",V,-32,f[3][0],f[3][1]),nr("b3","left",V,-32,f[4][0],f[4][1]),nr("b4","left",-38,-36,f[5][0],f[5][1]),nr("b5","left",-38,-32,f[6][0],f[6][1]),nr("b6","right",40,-32,f[7][0],f[7][1]),nr("b7","right",40,-28,f[8][0],f[8][1]),nr("b8","right",40,-34,f[9][0],f[9][1])].join(`
 `);return`<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
